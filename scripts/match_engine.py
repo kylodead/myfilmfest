@@ -138,7 +138,17 @@ def _release_date_sort_key(release_date_str):
         return float("inf")
 
 
-def select_cinema_picks(billboard, taste_profile, favorite_actors, watchlist_ids):
+def _awards_for(awards_index, imdb_id, titles, taste_profile):
+    """Payload de nominaciones de una película NO vista (None si no hay índice,
+    no está nominada o ya la has votado)."""
+    if awards_index is None or not imdb_id:
+        return None
+    if imdb_id in taste_profile.get("rated_ids", set()):
+        return None
+    return awards_index.for_imdb(imdb_id, titles)
+
+
+def select_cinema_picks(billboard, taste_profile, favorite_actors, watchlist_ids, awards_index=None):
     """
     billboard: { cinema_name: [ {title, showtimes, listing_url, imdb_id},
     ... ] }
@@ -159,12 +169,18 @@ def select_cinema_picks(billboard, taste_profile, favorite_actors, watchlist_ids
             include, reason, score, info = _score_and_reason(
                 imdb_id, taste_profile, favorite_actors, watchlist_ids
             )
+            awards = _awards_for(awards_index, imdb_id, [f.get("title"), f.get("imdb_hint_title")], taste_profile)
+            if not include and awards:
+                # Temporada de premios: una nominada que no has visto entra
+                # aunque no encaje con tus gustos (pedido de David, 30 nov 2026).
+                include, reason, score, info = True, "Nominada a premios — para verla esta semana", 70, {}
             if not include:
                 continue
             entry = by_imdb.setdefault(
                 imdb_id,
                 {
                     "imdb_id": imdb_id,
+                    "awards": awards,
                     "reason": reason,
                     "score": score,
                     "info": info,
@@ -227,6 +243,7 @@ def select_cinema_picks(billboard, taste_profile, favorite_actors, watchlist_ids
                 "score": entry["score"],
                 "release_date": info.get("release_date"),
                 "cinemas": entry["cinemas"],
+                "awards": entry.get("awards"),
             }
         )
 
@@ -252,7 +269,7 @@ RADAR_MIN_SCORE = 65
 
 
 def select_radar_picks(candidates, taste_profile, favorite_actors, watchlist_ids,
-                       showtimes_fetcher):
+                       showtimes_fetcher, awards_index=None):
     """
     candidates: [{fa_id, title, imdb_id, imdb_hint_title, imdb_hint_poster}]
     (ver cines_madrid.get_radar_candidates). showtimes_fetcher(fa_id) ->
@@ -268,6 +285,9 @@ def select_radar_picks(candidates, taste_profile, favorite_actors, watchlist_ids
         include, reason, score, info = _score_and_reason(
             imdb_id, taste_profile, favorite_actors, watchlist_ids
         )
+        awards = _awards_for(awards_index, imdb_id, [c.get("title"), c.get("imdb_hint_title")], taste_profile)
+        if awards and (not include or score < RADAR_MIN_SCORE):
+            include, reason, score, info = True, "Nominada a premios — para verla esta semana", RADAR_MIN_SCORE, {}
         if not include or score < RADAR_MIN_SCORE:
             continue
         cinemas = showtimes_fetcher(c["fa_id"])
@@ -291,6 +311,7 @@ def select_radar_picks(candidates, taste_profile, favorite_actors, watchlist_ids
                 "score": score,
                 "release_date": info.get("release_date"),
                 "cinemas": cinemas,
+                "awards": awards,
                 "source": "radar",
             }
         )
@@ -309,6 +330,8 @@ def merge_radar_into_cinema_picks(cinema_picks, radar_picks):
             cinema_picks.append(r)
             by_id[r["imdb_id"]] = r
             continue
+        if r.get("awards") and not existing.get("awards"):
+            existing["awards"] = r["awards"]
         have = {c["name"] for c in existing["cinemas"]}
         for c in r["cinemas"]:
             if c["name"] not in have:
