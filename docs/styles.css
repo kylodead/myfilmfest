@@ -275,3 +275,18 @@ html, body {
   background: none; border: none; color: var(--text-dim);
   font-size: 1.4rem; cursor: pointer; line-height: 1;
 }
+
+/* Temporada de premios: recuadro especial de nominaciones */
+.awards-box {
+  margin: 6px 0 8px;
+  padding: 8px 10px;
+  border: 1.5px solid #e8b23d;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(232,178,61,0.16), rgba(232,178,61,0.05));
+}
+.awards-head { display: flex; align-items: center; gap: 6px; }
+.awards-trophy { font-size: 1rem; }
+.awards-title { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #e8b23d; }
+.awards-summary { margin: 3px 0 0; font-size: 0.84rem; font-weight: 700; }
+.cinema-item-awarded { box-shadow: 0 0 0 1.5px #e8b23d, 0 1px 3px rgba(0,0,0,0.15); }
+.card-awarded { box-shadow: 0 0 0 1.5px #e8b23d, 0 1px 3px rgba(0,0,0,0.15); }
