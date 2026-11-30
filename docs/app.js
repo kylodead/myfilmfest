@@ -44,6 +44,25 @@
     return img;
   }
 
+  function text(tag, className, t) {
+    const e = document.createElement(tag);
+    if (className) e.className = className;
+    e.textContent = t;
+    return e;
+  }
+
+  // Recuadro de temporada de premios: solo marca que está nominada y a qué
+  // premios (sin listar categorías). `forWeek`: en cines añade "para ver esta semana".
+  function buildAwardsBox(awards, forWeek) {
+    const box = el("div", "awards-box");
+    const head = el("div", "awards-head");
+    head.appendChild(text("span", "awards-trophy", "🏆"));
+    head.appendChild(text("span", "awards-title", forWeek ? "Nominada · para ver esta semana" : "Nominada"));
+    box.appendChild(head);
+    box.appendChild(text("p", "awards-summary", awards.summary || ""));
+    return box;
+  }
+
   function buildStreamingCard(item) {
     const card = el("div", "card");
     card.appendChild(posterImg(item.poster, item.title));
@@ -52,6 +71,7 @@
     body.appendChild(el("span", "card-badge", [dayLabel, item.platform].filter(Boolean).join(" · ")));
     body.appendChild(el("p", "card-title", item.title || ""));
     body.appendChild(el("p", "card-reason", item.reason || ""));
+    if (item.awards) card.classList.add("card-awarded");
     card.appendChild(body);
     card.addEventListener("click", () => openStreamingModal(item));
     return card;
@@ -78,7 +98,14 @@
     if (item.release_date) {
       info.appendChild(el("p", "cinema-item-release", "Estreno: " + formatDateEs(item.release_date)));
     }
-    info.appendChild(el("p", "card-reason", item.reason || ""));
+    if (item.awards) {
+      row.classList.add("cinema-item-awarded");
+      info.appendChild(buildAwardsBox(item.awards, true));
+    }
+    // Si el único motivo es la nominación, el recuadro ya lo dice todo.
+    if (!(item.awards && /^Nominada/.test(item.reason || ""))) {
+      info.appendChild(el("p", "card-reason", item.reason || ""));
+    }
 
     const list = el("div", "cinema-item-showings");
     (item.cinemas || []).forEach((c) => {
@@ -140,7 +167,8 @@
         `${dayLabel}Disponible en ${item.platform || "—"}${item.rating ? " · IMDb " + item.rating : ""}`
       )
     );
-    if (item.reason) wrap.appendChild(el("p", "", item.reason));
+    if (item.awards) wrap.appendChild(buildAwardsBox(item.awards, false));
+    else if (item.reason) wrap.appendChild(el("p", "", item.reason));
     const a = el("a", "imdb-link", "Ver ficha en IMDb");
     a.href = item.imdb_url || "#";
     a.target = "_blank";
