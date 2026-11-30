@@ -85,7 +85,7 @@ STALE_CACHE_FILE_MAX_AGE_DAYS = 365
 
 # El historial de streaming (pick_history.py) tiene su propia poda por
 # semanas (ver ese fichero) — nunca lo debe tocar esta limpieza genérica.
-_CACHE_PRUNE_EXCLUDE_NAMES = {"streaming_pick_history.json"}
+_CACHE_PRUNE_EXCLUDE_NAMES = {"streaming_pick_history.json", "awards_imdb_ids.json"}
 
 
 def prune_stale_cache():
