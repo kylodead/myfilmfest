@@ -114,8 +114,21 @@ def main():
     # abajo y el comentario en pick_history.py.
     friday, saturday, sunday, monday, thursday = _next_weekend_and_week()
 
+    # Temporada de premios (30 nov 2026): nominaciones de data/awards.json.
+    # Si falla, la app sigue sin premios (se avisa en errors).
+    awards_index = None
+    try:
+        from awards import load_awards_index
+
+        print("→ Premios (data/awards.json)...")
+        awards_index = load_awards_index()
+    except Exception as e:
+        errors.append(f"premios: {e}")
+        traceback.print_exc()
+
     cinema_picks = select_cinema_picks(
-        billboard, taste_profile, favorite_actors, watchlist_ids
+        billboard, taste_profile, favorite_actors, watchlist_ids,
+        awards_index=awards_index,
     )
 
     # Radar de estrenos (13 oct 2026): segunda vía independiente de la lista
@@ -129,7 +142,7 @@ def main():
         print("→ Radar de estrenos (todos los cines de Madrid)...")
         radar_picks = select_radar_picks(
             get_radar_candidates(), taste_profile, favorite_actors, watchlist_ids,
-            get_madrid_showtimes_for_film,
+            get_madrid_showtimes_for_film, awards_index=awards_index,
         )
         cinema_picks = merge_radar_into_cinema_picks(cinema_picks, radar_picks)
     except Exception as e:
@@ -194,6 +207,26 @@ def main():
     # ofrecer el mismo título. Se anota bajo la semana `friday` (no "hoy"):
     # relanzar el mismo viernes varias veces sobrescribe la misma entrada de
     # semana en vez de acumular varias, ver pick_history.py.
+    # Temporada de premios: UNA de las selecciones es una nominada sin ver
+    # que ya está en tus plataformas (si la hay). Se calcula DESPUÉS de las
+    # normales y excluye lo ya ofrecido; ver awards.apply_awards_to_streaming.
+    if awards_index is not None:
+        try:
+            from awards import apply_awards_to_streaming, select_awards_streaming_pick
+            from match_engine import WEEKEND_DAYS
+
+            award_pick = select_awards_streaming_pick(
+                awards_index, taste_profile,
+                excluded_ids=excluded_repeat_ids,
+                skip_ids={p["imdb_id"] for p in streaming_picks},
+            )
+            streaming_picks = apply_awards_to_streaming(
+                streaming_picks, award_pick, awards_index, WEEKEND_DAYS
+            )
+        except Exception as e:
+            errors.append(f"premios streaming: {e}")
+            traceback.print_exc()
+
     record_shown(
         (p["imdb_id"] for p in streaming_picks),
         week_of=friday,
