@@ -1,50 +1,1003 @@
 {
-  "generated_at": "2026-11-27T09:31",
-  "week_label": "27/11 – 03/12",
+  "generated_at": "2026-12-04T09:35",
+  "week_label": "04/12 – 10/12",
   "weekend": {
-    "range": "27/11 – 29/11",
+    "range": "04/12 – 06/12",
     "picks": [
       {
-        "imdb_id": "tt30851137",
-        "title": "¡La novia!",
-        "poster": "https://image.tmdb.org/t/p/w500/4xC5IfnCekweHkTFjqQsMOC1gca.jpg",
-        "rating": 6.028,
-        "imdb_url": "https://www.imdb.com/title/tt30851137/",
-        "platform": "Movistar Plus+",
-        "release_date": "2026-11-25",
+        "imdb_id": "tt21285562",
+        "title": "La constelación del perro",
+        "poster": "https://image.tmdb.org/t/p/w500/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
+        "rating": 7.178,
+        "imdb_url": "https://www.imdb.com/title/tt21285562/",
+        "platform": "Disney Plus",
+        "release_date": "2026-12-03",
         "reason": "Está en tu lista de pendientes",
         "score": 100,
         "day": "viernes"
       },
       {
-        "imdb_id": "tt37601810",
-        "title": "Mala bestia",
-        "poster": "https://image.tmdb.org/t/p/w500/qiZI9w7KZCqZgQW0rM60APcuWKe.jpg",
-        "rating": 5.333,
-        "imdb_url": "https://www.imdb.com/title/tt37601810/",
-        "platform": "Movistar Plus+",
-        "release_date": "2026-11-24",
-        "reason": "Está en tu lista de pendientes",
-        "score": 100,
+        "imdb_id": "tt34382912",
+        "title": "The Gallerist",
+        "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "rating": 6.0,
+        "imdb_url": "https://www.imdb.com/title/tt34382912/",
+        "platform": "Netflix",
+        "release_date": "2026-12-04",
+        "reason": "Sale Jenna Ortega y Natalie Portman, de tus actores favoritos",
+        "score": 85,
         "day": "sábado"
       },
       {
-        "imdb_id": "tt14413964",
-        "title": "Hermanastras",
-        "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-        "rating": 7.2,
-        "imdb_url": "https://www.imdb.com/title/tt14413964/",
-        "platform": "Netflix",
-        "release_date": "2026-11-20",
-        "reason": "Sale Amanda Seyfried y Stephanie Hsu, de tus actores favoritos",
-        "score": 85,
+        "imdb_id": "tt35705184",
+        "title": "Tres adioses",
+        "poster": "https://image.tmdb.org/t/p/w500/ooJChz3CumTevKFMd6fTETcmIm.jpg",
+        "rating": 7.107,
+        "imdb_url": "https://www.imdb.com/title/tt35705184/",
+        "platform": "Movistar Plus+",
+        "release_date": "2026-02-06",
+        "reason": "Nominada a Feroz · Forqué",
+        "score": 90,
+        "awards": {
+          "summary": "Feroz · Forqué",
+          "total": 3,
+          "premios": [
+            {
+              "id": "feroz",
+              "nombre": "Premios Feroz",
+              "gala": "2027-01-23",
+              "n": 2
+            },
+            {
+              "id": "forque",
+              "nombre": "Premios Forqué",
+              "gala": "2026-12-19",
+              "n": 1
+            }
+          ]
+        },
+        "source": "premios",
         "day": "domingo"
       }
     ]
   },
   "cinema_week": {
-    "range": "30/11 – 03/12",
+    "range": "07/12 – 10/12",
     "picks": [
+      {
+        "imdb_id": "tt38999949",
+        "title": "Burundanga",
+        "poster": "https://image.tmdb.org/t/p/w500/dooIbNThUhVNzhZoIw1INzttev.jpg",
+        "rating": 0.0,
+        "imdb_url": "https://www.imdb.com/title/tt38999949/",
+        "reason": "Está en tu lista de pendientes",
+        "score": 100,
+        "release_date": "2026-12-04",
+        "cinemas": [
+          {
+            "name": "Cines La Rambla",
+            "showtimes": [
+              "Viernes 4 · 17:40",
+              "Viernes 4 · 20:45",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 17:40",
+              "Sábado 5 · 20:45",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:25",
+              "Domingo 6 · 20:30"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Cinesa  Xanadú",
+            "showtimes": [
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 18:05",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 12:35",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 18:05",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 12:35",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:05",
+              "Domingo 6 · 21:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Equinoccio",
+            "showtimes": [
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 20:20",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa LUXE Oasiz",
+            "showtimes": [
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:55",
+              "Viernes 4 · 21:15",
+              "Sábado 5 · 12:30",
+              "Sábado 5 · 16:40",
+              "Sábado 5 · 18:50",
+              "Sábado 5 · 21:10",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:40",
+              "Domingo 6 · 18:50",
+              "Domingo 6 · 21:10"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa La Gavia",
+            "showtimes": [
+              "Viernes 4 · 17:15",
+              "Viernes 4 · 19:40",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 17:15",
+              "Sábado 5 · 19:40",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 17:15",
+              "Domingo 6 · 19:40",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa La Moraleja",
+            "showtimes": [
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 18:45",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 18:45",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 18:45",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Las Rozas - Heron City",
+            "showtimes": [
+              "Viernes 4 · 15:55",
+              "Viernes 4 · 18:05",
+              "Viernes 4 · 20:15",
+              "Viernes 4 · 22:25",
+              "Sábado 5 · 15:55",
+              "Sábado 5 · 18:05",
+              "Sábado 5 · 20:15",
+              "Sábado 5 · 22:25",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 15:55",
+              "Domingo 6 · 18:05",
+              "Domingo 6 · 20:15",
+              "Domingo 6 · 22:25"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Loranca",
+            "showtimes": [
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 18:50",
+              "Viernes 4 · 22:35",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 18:50",
+              "Sábado 5 · 22:35",
+              "Domingo 6 · 12:35",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 18:50",
+              "Domingo 6 · 22:35"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Manoteras",
+            "showtimes": [
+              "Viernes 4 · 17:15",
+              "Viernes 4 · 19:40",
+              "Viernes 4 · 22:10",
+              "Sábado 5 · 12:20",
+              "Sábado 5 · 17:15",
+              "Sábado 5 · 19:40",
+              "Sábado 5 · 22:10",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 17:15",
+              "Domingo 6 · 19:40",
+              "Domingo 6 · 22:10"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Méndez Álvaro",
+            "showtimes": [
+              "Viernes 4 · 16:05",
+              "Viernes 4 · 18:25",
+              "Viernes 4 · 20:35",
+              "Viernes 4 · 22:45",
+              "Sábado 5 · 16:05",
+              "Sábado 5 · 18:25",
+              "Sábado 5 · 20:35",
+              "Sábado 5 · 22:45",
+              "Domingo 6 · 16:05",
+              "Domingo 6 · 18:25",
+              "Domingo 6 · 20:35",
+              "Domingo 6 · 22:45"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Nassica-Getafe",
+            "showtimes": [
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 18:40",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 12:30",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 18:40",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 18:40",
+              "Domingo 6 · 21:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Proyecciones",
+            "showtimes": [],
+            "listing_url": "https://www.cinesa.es/cines/proyecciones/"
+          },
+          {
+            "name": "Cinesa Príncipe Pío",
+            "showtimes": [
+              "Viernes 4 · 17:15",
+              "Viernes 4 · 19:45",
+              "Viernes 4 · 22:15",
+              "Sábado 5 · 12:10",
+              "Sábado 5 · 17:15",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 22:15",
+              "Domingo 6 · 17:15",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 22:15"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Kinépolis Madrid Ciudad de la Imagen",
+            "showtimes": [
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 20:00",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:00",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Kinépolis Madrid Diversia",
+            "showtimes": [
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 19:40",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 16:50",
+              "Sábado 5 · 19:40",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 16:50",
+              "Domingo 6 · 19:40",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Ocine Quadernillos",
+            "showtimes": [
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 12:10",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:20"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Ocine Urban X-Madrid",
+            "showtimes": [
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 17:30",
+              "Viernes 4 · 21:45",
+              "Viernes 4 · 23:30",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:30",
+              "Sábado 5 · 21:45",
+              "Sábado 5 · 23:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:30",
+              "Domingo 6 · 21:45"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Yelmo Cines Islazul",
+            "showtimes": [
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:45",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:45",
+              "Domingo 6 · 12:50",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:45"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines La Vaguada",
+            "showtimes": [
+              "Viernes 4 · 15:10",
+              "Viernes 4 · 19:30",
+              "Viernes 4 · 21:25",
+              "Viernes 4 · 23:20",
+              "Sábado 5 · 15:05",
+              "Sábado 5 · 19:30",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 21:25",
+              "Domingo 6 · 23:20"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Planetocio",
+            "showtimes": [
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 19:25",
+              "Viernes 4 · 21:35",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 20:50",
+              "Sábado 5 · 22:05",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 19:25",
+              "Domingo 6 · 21:25"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Plaza Norte 2",
+            "showtimes": [
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 20:20",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 13:00",
+              "Sábado 5 · 15:40",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 13:00",
+              "Domingo 6 · 15:40",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:20"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Plenilunio",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Viernes 4 · 19:25",
+              "Viernes 4 · 21:20",
+              "Viernes 4 · 23:15",
+              "Sábado 5 · 16:10",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:05",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 15:00",
+              "Domingo 6 · 16:10",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:05",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Rivas H2O",
+            "showtimes": [
+              "Viernes 4 · 17:15",
+              "Viernes 4 · 19:15",
+              "Viernes 4 · 21:15",
+              "Viernes 4 · 23:15",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:40",
+              "Sábado 5 · 19:35",
+              "Sábado 5 · 21:30",
+              "Sábado 5 · 23:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:40",
+              "Domingo 6 · 19:35",
+              "Domingo 6 · 21:30",
+              "Domingo 6 · 23:30"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Tresaguas",
+            "showtimes": [
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 20:25",
+              "Viernes 4 · 22:25",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:25",
+              "Domingo 6 · 14:00",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:00"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Parque Corredor",
+            "showtimes": [
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 19:10",
+              "Viernes 4 · 21:05",
+              "Viernes 4 · 23:30",
+              "Sábado 5 · 19:20",
+              "Sábado 5 · 21:15",
+              "Sábado 5 · 23:10",
+              "Domingo 6 · 13:25",
+              "Domingo 6 · 19:10",
+              "Domingo 6 · 21:05",
+              "Domingo 6 · 23:30"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "mk2 Palacio de Hielo",
+            "showtimes": [
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 12:15",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:30"
+            ],
+            "listing_url": "https://www.mk2cines.es"
+          }
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt32332915",
+        "title": "I Want Your Sex",
+        "poster": "https://image.tmdb.org/t/p/w500/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+        "rating": 5.95,
+        "imdb_url": "https://www.imdb.com/title/tt32332915/",
+        "reason": "Está en tu lista de pendientes",
+        "score": 100,
+        "release_date": "2026-12-04",
+        "cinemas": [
+          {
+            "name": "Cines Embajadores",
+            "showtimes": [],
+            "listing_url": "https://cinesembajadores.es/madrid/cartelera-del-dia/"
+          },
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Viernes 4 · 22:40",
+              "Sábado 5 · 20:15",
+              "Sábado 5 · 22:40",
+              "Domingo 6 · 20:15",
+              "Domingo 6 · 22:40",
+              "Lunes 7 · 20:15",
+              "Lunes 7 · 22:40",
+              "Martes 8 · 20:15",
+              "Martes 8 · 22:40",
+              "Miércoles 9 · 20:15",
+              "Miércoles 9 · 22:40",
+              "Jueves 10 · 20:15",
+              "Jueves 10 · 22:40"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/i-want-your-sex/"
+          },
+          {
+            "name": "Cinesa Las Rozas - Heron City",
+            "showtimes": [
+              "Viernes 4 · 21:50",
+              "Sábado 5 · 21:50",
+              "Domingo 6 · 21:50"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Manoteras",
+            "showtimes": [
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 21:40",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 21:40",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 21:40",
+              "Viernes 4 · 16:15",
+              "Sábado 5 · 16:15",
+              "Domingo 6 · 16:15"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Nassica-Getafe",
+            "showtimes": [
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 12:30",
+              "Sábado 5 · 15:00",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 15:00",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          }
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt37304295",
+        "title": "Ojczyzna",
+        "poster": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+        "rating": 7.2,
+        "imdb_url": "https://www.imdb.com/title/tt37304295/",
+        "reason": "Está en tu lista de pendientes",
+        "score": 100,
+        "release_date": "2026-12-04",
+        "cinemas": [
+          {
+            "name": "Cines Embajadores",
+            "showtimes": [
+              "Martes 8 · 20:30",
+              "Jueves 10 · 18:20",
+              "Jueves 10 · 20:30",
+              "Jueves 10 · 22:10",
+              "Martes 8 · 15:50",
+              "Martes 8 · 18:30"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Cines La Rambla",
+            "showtimes": [
+              "Viernes 4 · 19:15",
+              "Sábado 5 · 19:15",
+              "Domingo 6 · 19:00",
+              "Jueves 10 · 18:00",
+              "Jueves 10 · 19:30",
+              "Jueves 10 · 21:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Cines Renoir (Plaza de España)",
+            "showtimes": [
+              "Viernes 4 · 15:55",
+              "Viernes 4 · 18:25",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 22:35",
+              "Sábado 5 · 15:55",
+              "Sábado 5 · 18:25",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 22:35",
+              "Domingo 6 · 15:55",
+              "Domingo 6 · 18:25",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:35",
+              "Lunes 7 · 15:55",
+              "Lunes 7 · 18:25",
+              "Lunes 7 · 20:10",
+              "Lunes 7 · 22:35",
+              "Martes 8 · 15:55",
+              "Martes 8 · 18:25",
+              "Martes 8 · 20:10",
+              "Martes 8 · 22:35",
+              "Miércoles 9 · 15:55",
+              "Miércoles 9 · 18:25",
+              "Miércoles 9 · 20:10",
+              "Miércoles 9 · 22:35",
+              "Jueves 10 · 15:55",
+              "Jueves 10 · 18:25",
+              "Jueves 10 · 20:10",
+              "Jueves 10 · 22:35"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/fatherland/"
+          },
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Viernes 4 · 19:00",
+              "Sábado 5 · 19:00",
+              "Domingo 6 · 19:00",
+              "Lunes 7 · 19:00",
+              "Martes 8 · 19:00",
+              "Miércoles 9 · 19:00",
+              "Jueves 10 · 19:00"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/fatherland/"
+          },
+          {
+            "name": "Cines Renoir (Retiro)",
+            "showtimes": [
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:15",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:15",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:15",
+              "Lunes 7 · 16:00",
+              "Lunes 7 · 17:45",
+              "Lunes 7 · 20:30",
+              "Lunes 7 · 22:15",
+              "Martes 8 · 16:00",
+              "Martes 8 · 17:45",
+              "Martes 8 · 20:30",
+              "Martes 8 · 22:15",
+              "Miércoles 9 · 16:00",
+              "Miércoles 9 · 17:45",
+              "Miércoles 9 · 20:30",
+              "Miércoles 9 · 22:15",
+              "Jueves 10 · 16:00",
+              "Jueves 10 · 17:45",
+              "Jueves 10 · 20:30",
+              "Jueves 10 · 22:15"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/fatherland/"
+          },
+          {
+            "name": "Cinesa Equinoccio",
+            "showtimes": [
+              "Viernes 4 · 16:10",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 21:00"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Las Rozas - Heron City",
+            "showtimes": [
+              "Viernes 4 · 17:05",
+              "Viernes 4 · 22:25",
+              "Sábado 5 · 17:05",
+              "Sábado 5 · 20:20",
+              "Domingo 6 · 12:25",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:25",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 22:25",
+              "Domingo 6 · 17:05"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Manoteras",
+            "showtimes": [
+              "Viernes 4 · 18:55",
+              "Viernes 4 · 21:10",
+              "Sábado 5 · 18:55",
+              "Sábado 5 · 21:10",
+              "Domingo 6 · 18:55",
+              "Domingo 6 · 21:10",
+              "Viernes 4 · 15:55",
+              "Sábado 5 · 15:55",
+              "Domingo 6 · 15:55"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Méndez Álvaro",
+            "showtimes": [
+              "Viernes 4 · 16:25",
+              "Viernes 4 · 18:25",
+              "Sábado 5 · 16:20",
+              "Domingo 6 · 12:25",
+              "Domingo 6 · 18:25",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 12:25",
+              "Sábado 5 · 18:25",
+              "Domingo 6 · 16:20"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Nassica-Getafe",
+            "showtimes": [
+              "Viernes 4 · 21:20",
+              "Sábado 5 · 12:20",
+              "Sábado 5 · 21:25",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 21:30",
+              "Viernes 4 · 19:15",
+              "Sábado 5 · 19:15",
+              "Domingo 6 · 19:20"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Mk2 Cine Paz",
+            "showtimes": [
+              "16:15",
+              "18:00"
+            ],
+            "listing_url": "https://www.cinepazmadrid.es/es/detalles/116701_1_W_0/fatherland"
+          },
+          {
+            "name": "Sala Equis",
+            "showtimes": [
+              "Martes 15 · 19:30"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Yelmo Cines Ideal",
+            "showtimes": [],
+            "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
+          },
+          {
+            "name": "Zoco Majadahonda",
+            "showtimes": [
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 22:20",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 20:20",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 20:20"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "mk2 Palacio de Hielo",
+            "showtimes": [
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 20:30",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 20:30",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 20:30",
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 22:30"
+            ],
+            "listing_url": "https://www.mk2cines.es"
+          }
+        ],
+        "awards": {
+          "summary": "European",
+          "total": 11,
+          "premios": [
+            {
+              "id": "efa",
+              "nombre": "European Film Awards",
+              "gala": "2027-01-16",
+              "n": 11
+            }
+          ]
+        }
+      },
+      {
+        "imdb_id": "tt37063545",
+        "title": "Trinidad",
+        "poster": "https://image.tmdb.org/t/p/w500/lNwmSbMqUTGisUb6U9FMbZdAbzl.jpg",
+        "rating": 0.0,
+        "imdb_url": "https://www.imdb.com/title/tt37063545/",
+        "reason": "Sale Gabriela Andrada y Paz Vega, de tus actores favoritos",
+        "score": 85,
+        "release_date": "2026-12-04",
+        "cinemas": [
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:10",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 20:10",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:10",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 18:00",
+              "Lunes 7 · 20:10",
+              "Martes 8 · 15:50",
+              "Martes 8 · 18:00",
+              "Martes 8 · 20:10",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 18:00",
+              "Miércoles 9 · 20:10",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 18:00",
+              "Jueves 10 · 20:10"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/trinidad/"
+          },
+          {
+            "name": "Cinesa  Xanadú",
+            "showtimes": [
+              "Viernes 4 · 21:35",
+              "Sábado 5 · 21:35",
+              "Domingo 6 · 21:35"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Las Rozas - Heron City",
+            "showtimes": [
+              "Viernes 4 · 16:55",
+              "Sábado 5 · 16:55",
+              "Domingo 6 · 16:55"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Manoteras",
+            "showtimes": [
+              "Viernes 4 · 21:20",
+              "Sábado 5 · 21:20",
+              "Domingo 6 · 21:20"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Méndez Álvaro",
+            "showtimes": [
+              "Viernes 4 · 21:55",
+              "Sábado 5 · 21:55",
+              "Domingo 6 · 21:55"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Nassica-Getafe",
+            "showtimes": [
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 22:45",
+              "Sábado 5 · 12:35",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 22:45",
+              "Domingo 6 · 12:35",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 22:45"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Kinépolis Madrid Ciudad de la Imagen",
+            "showtimes": [
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 16:15",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 22:00",
+              "Viernes 4 · 19:00",
+              "Sábado 5 · 19:00",
+              "Domingo 6 · 16:15"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Spazio Cines",
+            "showtimes": [
+              "Viernes 4 · 19:45",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 22:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Yelmo Cines Rivas H2O",
+            "showtimes": [
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 22:25",
+              "Sábado 5 · 20:00",
+              "Sábado 5 · 22:25",
+              "Domingo 6 · 20:00",
+              "Domingo 6 · 22:25"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "mk2 Palacio de Hielo",
+            "showtimes": [
+              "Viernes 4 · 19:45",
+              "Viernes 4 · 22:05",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 22:05",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 22:05"
+            ],
+            "listing_url": "https://www.mk2cines.es"
+          }
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt18270542",
+        "title": "Ray Gunn",
+        "poster": "https://image.tmdb.org/t/p/w500/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+        "rating": 9.1,
+        "imdb_url": "https://www.imdb.com/title/tt18270542/",
+        "reason": "Sale Scarlett Johansson, de tus actores favoritos",
+        "score": 85,
+        "release_date": "2026-12-02",
+        "cinemas": [
+          {
+            "name": "Kinépolis Madrid Ciudad de la Imagen",
+            "showtimes": [
+              "Viernes 4 · 19:30",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 22:30"
+            ],
+            "listing_url": null
+          }
+        ],
+        "awards": null,
+        "source": "radar"
+      },
       {
         "imdb_id": "tt34966140",
         "title": "Ahora los suegros son ellos",
@@ -58,303 +1011,216 @@
           {
             "name": "Cines La Rambla",
             "showtimes": [
-              "Viernes 27 · 17:30",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 22:15",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 17:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 22:15",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 15:40",
-              "Domingo 29 · 17:25",
-              "Domingo 29 · 20:15"
+              "Viernes 4 · 17:25",
+              "Viernes 4 · 20:30",
+              "Sábado 5 · 17:25",
+              "Sábado 5 · 20:30",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:40"
             ],
             "listing_url": null
           },
           {
             "name": "Cinesa  Xanadú",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:40",
-              "Sábado 28 · 12:00",
-              "Domingo 29 · 12:00"
+              "Viernes 4 · 16:15",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:40",
+              "Sábado 5 · 12:15",
+              "Sábado 5 · 16:15",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 12:15",
+              "Domingo 6 · 16:15",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 21:45"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Equinoccio",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 22:40",
-              "Sábado 28 · 12:00",
-              "Domingo 29 · 12:00"
+              "Viernes 4 · 16:15",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:45",
+              "Sábado 5 · 16:15",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 16:15",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 21:45",
+              "Sábado 5 · 12:50",
+              "Domingo 6 · 12:50"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa LUXE Oasiz",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:40",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:35",
-              "Viernes 27 · 23:00",
-              "Sábado 28 · 12:25",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:40",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:35",
-              "Sábado 28 · 23:05",
-              "Domingo 29 · 12:25",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:40",
-              "Viernes 27 · 15:45",
-              "Sábado 28 · 15:45"
+              "Viernes 4 · 16:15",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:45",
+              "Sábado 5 · 12:25",
+              "Sábado 5 · 16:25",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 12:25",
+              "Domingo 6 · 16:25",
+              "Domingo 6 · 19:10",
+              "Domingo 6 · 21:45"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa La Gavia",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45"
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:40",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:40",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 21:40"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa La Moraleja",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 14:40",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45"
+              "Viernes 4 · 16:25",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 22:35",
+              "Sábado 5 · 16:25",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 22:35",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:25",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 22:35"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Las Rosas",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:45",
-              "Lunes 30 · 21:45",
-              "Martes 1 · 21:45"
+              "Viernes 4 · 16:15",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 22:40",
+              "Sábado 5 · 16:15",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 22:40",
+              "Domingo 6 · 16:15",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 22:40"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Las Rozas - Heron City",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 17:30",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 17:30",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 12:05",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 17:30",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 22:45"
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 19:05",
+              "Viernes 4 · 21:45",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 19:05",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 19:05",
+              "Domingo 6 · 21:45",
+              "Viernes 4 · 16:00",
+              "Sábado 5 · 16:00",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 16:00"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Loranca",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:05",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:05",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:05",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:45"
+              "Viernes 4 · 16:50",
+              "Viernes 4 · 19:30",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 16:50",
+              "Sábado 5 · 19:30",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:50",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 22:00"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Manoteras",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 17:50",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 12:45",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 22:45"
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:45",
+              "Sábado 5 · 12:35",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 12:35",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 21:45",
+              "Viernes 4 · 20:45",
+              "Sábado 5 · 20:45",
+              "Domingo 6 · 20:45"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Méndez Álvaro",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 12:10",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 12:25",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 20:25",
-              "Domingo 29 · 22:45"
+              "Viernes 4 · 16:25",
+              "Viernes 4 · 19:05",
+              "Viernes 4 · 21:45",
+              "Sábado 5 · 12:30",
+              "Sábado 5 · 16:25",
+              "Sábado 5 · 19:05",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 16:25",
+              "Domingo 6 · 19:05",
+              "Domingo 6 · 21:45"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Nassica-Getafe",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:45",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 23:20",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 14:50",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:45",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 23:20",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:45",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 17:10",
-              "Sábado 28 · 12:10",
-              "Sábado 28 · 15:45",
-              "Domingo 29 · 12:10",
-              "Domingo 29 · 21:30"
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 19:25",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 12:20",
+              "Sábado 5 · 14:35",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 19:25",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 14:35",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 19:25",
+              "Domingo 6 · 22:00"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Parquesur",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:35",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:35",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 21:45",
-              "Lunes 30 · 20:30"
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 22:00"
             ],
             "listing_url": "https://www.cinesa.es"
           },
@@ -366,173 +1232,141 @@
           {
             "name": "Cinesa Príncipe Pío",
             "showtimes": [
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 21:45",
-              "Sábado 28 · 12:25",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 21:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 21:45",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:10",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 22:40",
-              "Viernes 27 · 15:45",
-              "Sábado 28 · 15:40",
-              "Domingo 29 · 15:40",
-              "Martes 1 · 15:45"
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 22:05",
+              "Sábado 5 · 16:30",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:30",
+              "Domingo 6 · 16:30",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 22:05",
+              "Sábado 5 · 14:20"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
-            "name": "Conde Duque Auditorio Morasol",
-            "showtimes": [
-              "Sábado 28 · 19:45",
-              "Viernes 27 · 21:45"
-            ],
-            "listing_url": null
-          },
-          {
             "name": "Kinépolis Madrid Ciudad de la Imagen",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 19:30",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 19:30",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 19:30",
-              "Domingo 29 · 22:00",
-              "Viernes 27 · 19:00",
-              "Sábado 28 · 18:30",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 18:30",
-              "Domingo 29 · 21:00"
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 19:30",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 22:00",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 21:10",
+              "Domingo 6 · 21:30"
             ],
             "listing_url": null
           },
           {
             "name": "Kinépolis Madrid Diversia",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 22:00",
-              "Viernes 27 · 19:00",
-              "Sábado 28 · 16:30",
-              "Sábado 28 · 19:00",
-              "Domingo 29 · 15:30",
-              "Domingo 29 · 19:00"
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 20:05",
+              "Sábado 5 · 21:50",
+              "Domingo 6 · 20:05",
+              "Domingo 6 · 22:10",
+              "Viernes 4 · 17:00",
+              "Sábado 5 · 17:00",
+              "Domingo 6 · 17:00"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Plaza Éboli",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 19:15",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 19:15",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 19:15",
-              "Domingo 29 · 20:20"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 19:15",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:30"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Quadernillos",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 21:30",
-              "Viernes 27 · 22:30",
-              "Viernes 27 · 23:30",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 21:30",
-              "Sábado 28 · 22:30",
-              "Sábado 28 · 23:30",
-              "Domingo 29 · 12:10",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 21:30",
-              "Domingo 29 · 22:30",
-              "Jueves 3 · 20:10"
+              "Viernes 4 · 15:40",
+              "Viernes 4 · 17:30",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:50",
+              "Sábado 5 · 12:20",
+              "Sábado 5 · 15:40",
+              "Sábado 5 · 17:30",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:50",
+              "Domingo 6 · 15:40",
+              "Domingo 6 · 17:30",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:50",
+              "Martes 8 · 20:30"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Urban Caleido",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 20:30",
-              "Viernes 27 · 21:45",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 20:30",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 20:30",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:45"
+              "Viernes 4 · 16:10",
+              "Viernes 4 · 19:10",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 12:15",
+              "Sábado 5 · 16:10",
+              "Sábado 5 · 19:10",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 12:15",
+              "Domingo 6 · 16:10",
+              "Domingo 6 · 19:10",
+              "Domingo 6 · 21:00"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Urban X-Madrid",
             "showtimes": [
-              "Viernes 27 · 16:10",
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 22:30",
-              "Viernes 27 · 23:20",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 16:10",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 22:30",
-              "Sábado 28 · 23:20",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 16:10",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 22:30",
-              "Viernes 27 · 19:15",
-              "Sábado 28 · 19:15",
-              "Domingo 29 · 19:15"
+              "Viernes 4 · 16:10",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 20:20",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:40",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:40",
+              "Viernes 4 · 19:15"
             ],
             "listing_url": null
           },
           {
             "name": "Reston Cinema",
             "showtimes": [
-              "Jueves 3 · 20:40"
+              "Sábado 5 · 16:00",
+              "Domingo 6 · 16:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Spazio Cines",
+            "showtimes": [
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 19:00",
+              "Viernes 4 · 21:15",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 19:00",
+              "Sábado 5 · 21:15",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 19:00",
+              "Domingo 6 · 21:15"
             ],
             "listing_url": null
           },
@@ -544,212 +1378,197 @@
           {
             "name": "Yelmo Cines Islazul",
             "showtimes": [
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:30",
-              "Martes 1 · 20:15"
+              "Viernes 4 · 17:10",
+              "Viernes 4 · 19:25",
+              "Viernes 4 · 22:15",
+              "Sábado 5 · 17:05",
+              "Sábado 5 · 19:20",
+              "Sábado 5 · 21:35",
+              "Domingo 6 · 13:05",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 19:15",
+              "Domingo 6 · 21:35"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines La Vaguada",
             "showtimes": [
-              "Viernes 27 · 12:30",
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:30",
-              "Viernes 27 · 14:00",
-              "Sábado 28 · 14:00",
-              "Domingo 29 · 14:00",
-              "Martes 1 · 20:15"
+              "Viernes 4 · 13:20",
+              "Viernes 4 · 16:05",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 20:35",
+              "Viernes 4 · 22:55",
+              "Sábado 5 · 12:05",
+              "Sábado 5 · 14:35",
+              "Sábado 5 · 17:50",
+              "Sábado 5 · 20:05",
+              "Sábado 5 · 22:45",
+              "Domingo 6 · 16:05",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 20:35",
+              "Domingo 6 · 22:55",
+              "Martes 8 · 22:40"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Palafox",
             "showtimes": [
-              "Viernes 27 · 19:00",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 22:20",
-              "Viernes 27 · 16:00",
-              "Sábado 28 · 16:00",
-              "Domingo 29 · 16:00",
-              "Sábado 28 · 12:30",
-              "Domingo 29 · 12:55"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 18:35",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 12:20",
+              "Sábado 5 · 15:40",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 15:40",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 22:00"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Planetocio",
             "showtimes": [
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 20:30",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 20:30",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 20:30",
-              "Domingo 29 · 22:45",
-              "Martes 1 · 20:30",
-              "Miércoles 2 · 20:30"
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:15",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 17:30",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:15",
+              "Domingo 6 · 22:30",
+              "Martes 8 · 20:15"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Plaza Norte 2",
             "showtimes": [
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 19:35",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:00",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 21:45",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 21:45",
-              "Domingo 29 · 22:30",
-              "Sábado 28 · 13:30",
-              "Domingo 29 · 13:30"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 18:45",
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 21:10",
+              "Viernes 4 · 22:15",
+              "Viernes 4 · 23:30",
+              "Sábado 5 · 13:30",
+              "Sábado 5 · 14:45",
+              "Sábado 5 · 16:20",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 18:45",
+              "Sábado 5 · 20:00",
+              "Sábado 5 · 21:10",
+              "Sábado 5 · 22:15",
+              "Sábado 5 · 23:30",
+              "Domingo 6 · 13:30",
+              "Domingo 6 · 14:45",
+              "Domingo 6 · 16:20",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 18:45",
+              "Domingo 6 · 20:00",
+              "Domingo 6 · 21:10",
+              "Domingo 6 · 22:15",
+              "Martes 8 · 22:15"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Plenilunio",
             "showtimes": [
-              "Viernes 27 · 18:05",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 15:55",
-              "Sábado 28 · 18:05",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:55",
-              "Domingo 29 · 18:05",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:30",
-              "Viernes 27 · 17:10",
-              "Domingo 29 · 13:30"
+              "Viernes 4 · 17:55",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:55",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:55",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:20"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Rivas H2O",
             "showtimes": [
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:30",
-              "Martes 1 · 20:15"
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:45",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:45",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:45",
+              "Martes 8 · 22:45"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Tresaguas",
             "showtimes": [
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:30",
-              "Domingo 29 · 14:45"
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 20:30",
+              "Viernes 4 · 22:45",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 20:30",
+              "Sábado 5 · 22:50",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 22:50",
+              "Martes 8 · 22:40"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Parque Corredor",
             "showtimes": [
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 15:40",
-              "Domingo 29 · 17:55",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 22:25",
-              "Domingo 29 · 13:25"
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 20:25",
+              "Viernes 4 · 22:40",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:55",
+              "Sábado 5 · 20:05",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 15:40",
+              "Domingo 6 · 17:55",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:25",
+              "Martes 8 · 22:35"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "mk2 Palacio de Hielo",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 22:30"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:20",
+              "Viernes 4 · 22:30",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:30",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:30"
             ],
             "listing_url": "https://www.mk2cines.es"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt38454494",
@@ -762,33 +1581,39 @@
         "release_date": "2026-11-27",
         "cinemas": [
           {
+            "name": "Cines Embajadores",
+            "showtimes": [],
+            "listing_url": "https://cinesembajadores.es/madrid/cartelera-del-dia/"
+          },
+          {
             "name": "Cines Renoir (Princesa)",
             "showtimes": [
-              "Viernes 27 · 15:50",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 22:20",
-              "Sábado 28 · 15:50",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 22:20",
-              "Domingo 29 · 15:50",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 22:20",
-              "Lunes 30 · 15:50",
-              "Lunes 30 · 18:00",
-              "Lunes 30 · 20:10",
-              "Lunes 30 · 22:20",
-              "Martes 1 · 15:50",
-              "Martes 1 · 18:00",
-              "Miércoles 2 · 15:50",
-              "Miércoles 2 · 18:00",
-              "Miércoles 2 · 20:10",
-              "Miércoles 2 · 22:20",
-              "Jueves 3 · 15:50",
-              "Jueves 3 · 18:00",
-              "Jueves 3 · 22:20"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 22:20",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 22:20",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:20",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 18:00",
+              "Lunes 7 · 20:10",
+              "Lunes 7 · 22:20",
+              "Martes 8 · 15:50",
+              "Martes 8 · 18:00",
+              "Martes 8 · 20:10",
+              "Martes 8 · 22:20",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 18:00",
+              "Miércoles 9 · 20:10",
+              "Miércoles 9 · 22:20",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 18:00"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/el-director/"
           },
@@ -812,7 +1637,8 @@
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt38077943",
@@ -832,431 +1658,302 @@
           {
             "name": "Cines La Rambla",
             "showtimes": [
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:05",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 15:55",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 19:15",
-              "Sábado 28 · 20:05",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 15:55",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 20:05"
+              "Viernes 4 · 17:50",
+              "Viernes 4 · 19:55",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:50",
+              "Sábado 5 · 19:55",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 17:55",
+              "Domingo 6 · 20:00"
             ],
             "listing_url": null
           },
           {
             "name": "Cines Villa",
             "showtimes": [
-              "Viernes 27 · 19:15",
-              "Viernes 27 · 21:15",
-              "Sábado 28 · 19:15",
-              "Sábado 28 · 21:15",
-              "Domingo 29 · 19:30"
+              "Viernes 4 · 19:15",
+              "Sábado 5 · 19:15",
+              "Domingo 6 · 19:15"
             ],
             "listing_url": null
           },
           {
             "name": "Cinesa  Xanadú",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:05",
-              "Sábado 28 · 15:00",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:05",
-              "Domingo 29 · 15:00",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 12:35",
-              "Domingo 29 · 22:40",
-              "Viernes 27 · 22:00",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 22:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:20",
+              "Sábado 5 · 12:05",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:20",
+              "Domingo 6 · 12:05",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:20",
+              "Sábado 5 · 12:30",
+              "Domingo 6 · 12:30"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Equinoccio",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:10",
-              "Sábado 28 · 12:45",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:10",
-              "Domingo 29 · 12:45",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 12:25",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 12:25",
-              "Domingo 29 · 22:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 12:10",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 12:10",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:30",
+              "Sábado 5 · 12:45",
+              "Domingo 6 · 12:45"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa LUXE Oasiz",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 14:50",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:30",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 15:00",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:40",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 17:30",
-              "Sábado 28 · 12:10",
-              "Sábado 28 · 15:10",
-              "Domingo 29 · 12:10",
-              "Domingo 29 · 15:10"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:30",
+              "Viernes 4 · 18:40",
+              "Viernes 4 · 19:10",
+              "Sábado 5 · 12:15",
+              "Sábado 5 · 14:50",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:20",
+              "Sábado 5 · 18:25",
+              "Sábado 5 · 19:00",
+              "Domingo 6 · 12:15",
+              "Domingo 6 · 14:50",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:20",
+              "Domingo 6 · 18:25",
+              "Domingo 6 · 19:00"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa La Gavia",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:10",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:10",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:50",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:10"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:30"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa La Moraleja",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 17:25",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 20:00",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 17:25",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 20:00",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 14:50",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 17:25",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 20:00",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 21:50",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 21:50",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 21:50"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 14:40",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 19:30",
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:30",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:30",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:30"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Las Rosas",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:30",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:30",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:30",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 22:30"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:30"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Las Rozas - Heron City",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 18:45",
-              "Sábado 28 · 18:45",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 18:45",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 22:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:20",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:20",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:20",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 21:00",
+              "Domingo 6 · 12:15"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Loranca",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:15",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:30",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:05",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:10",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 21:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:40",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 19:10",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:40",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:10",
+              "Sábado 5 · 20:20",
+              "Domingo 6 · 12:05",
+              "Domingo 6 · 15:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:40",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:10",
+              "Domingo 6 · 20:20"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Manoteras",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 14:00",
-              "Sábado 28 · 15:55",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 14:00",
-              "Domingo 29 · 15:55",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 19:20",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 15:40",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 19:20",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 15:40",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 19:20"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 12:45",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 12:45",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:30",
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 12:25",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 20:20",
+              "Domingo 6 · 12:25",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 20:20"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Méndez Álvaro",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:05",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:05",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 12:20",
-              "Domingo 29 · 22:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:20",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:20",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:20",
+              "Domingo 6 · 22:00",
+              "Sábado 5 · 12:15"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Nassica-Getafe",
             "showtimes": [
-              "Viernes 27 · 15:50",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 12:05",
-              "Sábado 28 · 12:35",
-              "Sábado 28 · 15:10",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 12:05",
-              "Domingo 29 · 12:35",
-              "Domingo 29 · 15:10",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 21:00",
-              "Domingo 29 · 22:00",
-              "Viernes 27 · 17:15",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 17:15",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 17:15",
-              "Viernes 27 · 17:35",
-              "Sábado 28 · 12:25",
-              "Sábado 28 · 16:15",
-              "Domingo 29 · 12:25",
-              "Domingo 29 · 15:40"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 17:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:20",
+              "Viernes 4 · 20:05",
+              "Sábado 5 · 12:10",
+              "Sábado 5 · 15:00",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 17:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:20",
+              "Sábado 5 · 20:05",
+              "Domingo 6 · 12:10",
+              "Domingo 6 · 15:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:20",
+              "Domingo 6 · 20:05",
+              "Sábado 5 · 12:25",
+              "Domingo 6 · 12:25"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Cinesa Parquesur",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 14:40",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 21:00"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:20",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:20",
+              "Domingo 6 · 12:15",
+              "Domingo 6 · 14:45",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:20"
             ],
             "listing_url": "https://www.cinesa.es"
           },
@@ -1268,202 +1965,163 @@
           {
             "name": "Cinesa Príncipe Pío",
             "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 16:45",
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:20",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 12:05",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 16:45",
-              "Sábado 28 · 17:45",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:20",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:00",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:45",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:20",
-              "Domingo 29 · 21:00",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 15:00",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 20:20",
-              "Domingo 29 · 22:40"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 18:20",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 12:05",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:20",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:20",
+              "Domingo 6 · 19:30"
             ],
             "listing_url": "https://www.cinesa.es"
           },
           {
             "name": "Kinépolis Madrid Ciudad de la Imagen",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 19:30",
-              "Viernes 27 · 22:00",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 18:30",
-              "Sábado 28 · 19:30",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 18:30",
-              "Domingo 29 · 19:30",
-              "Domingo 29 · 22:00",
-              "Viernes 27 · 16:30",
-              "Viernes 27 · 19:00",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 16:30",
-              "Sábado 28 · 19:00",
-              "Domingo 29 · 16:30",
-              "Domingo 29 · 19:00",
-              "Sábado 28 · 16:15",
-              "Sábado 28 · 18:45",
-              "Domingo 29 · 16:15",
-              "Domingo 29 · 18:45",
-              "Sábado 28 · 17:30",
-              "Sábado 28 · 20:00",
-              "Domingo 29 · 17:30",
-              "Domingo 29 · 20:00"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 19:30",
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 19:30",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 21:00",
+              "Viernes 4 · 18:40",
+              "Sábado 5 · 19:00",
+              "Domingo 6 · 18:40"
             ],
             "listing_url": null
           },
           {
             "name": "Kinépolis Madrid Diversia",
             "showtimes": [
-              "Viernes 27 · 17:30",
-              "Viernes 27 · 18:30",
-              "Viernes 27 · 19:30",
-              "Viernes 27 · 21:30",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:30",
-              "Sábado 28 · 18:30",
-              "Sábado 28 · 19:30",
-              "Sábado 28 · 21:30",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:30",
-              "Domingo 29 · 18:30",
-              "Domingo 29 · 19:30",
-              "Domingo 29 · 21:30",
-              "Viernes 27 · 18:00",
-              "Sábado 28 · 16:30",
-              "Sábado 28 · 19:00",
-              "Domingo 29 · 16:30",
-              "Domingo 29 · 19:00",
-              "Viernes 27 · 18:45"
+              "Viernes 4 · 17:30",
+              "Viernes 4 · 18:30",
+              "Viernes 4 · 19:15",
+              "Viernes 4 · 21:30",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 17:30",
+              "Sábado 5 · 18:30",
+              "Sábado 5 · 19:30",
+              "Sábado 5 · 21:15",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 17:30",
+              "Domingo 6 · 18:30",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 21:15",
+              "Viernes 4 · 18:00",
+              "Sábado 5 · 16:25",
+              "Domingo 6 · 16:25",
+              "Viernes 4 · 17:00",
+              "Sábado 5 · 15:30"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Plaza Éboli",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 19:10",
-              "Viernes 27 · 20:20",
-              "Viernes 27 · 21:20",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 19:10",
-              "Sábado 28 · 20:20",
-              "Sábado 28 · 21:20",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 19:10",
-              "Domingo 29 · 21:20"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 19:10",
+              "Viernes 4 · 21:20",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 19:10",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 19:10"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Quadernillos",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 20:30",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 20:30",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 20:30",
-              "Domingo 29 · 22:40",
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 19:15",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 19:15",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 19:15",
-              "Domingo 29 · 12:00"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 19:15",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 19:15",
+              "Domingo 6 · 11:40",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 19:15",
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 18:10",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 18:10",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:10"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Urban Caleido",
             "showtimes": [
-              "Viernes 27 · 15:50",
-              "Viernes 27 · 16:40",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 20:20",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 15:50",
-              "Sábado 28 · 16:40",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 20:20",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 15:50",
-              "Domingo 29 · 16:40",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 20:20"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 18:00",
+              "Sábado 5 · 12:30",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:00",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 18:00"
             ],
             "listing_url": null
           },
           {
             "name": "Ocine Urban X-Madrid",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 19:10",
-              "Viernes 27 · 21:20",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 19:10",
-              "Sábado 28 · 21:20",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 19:10",
-              "Domingo 29 · 21:20",
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 20:20",
-              "Sábado 28 · 11:45",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 20:20",
-              "Domingo 29 · 11:45",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 20:20",
-              "Viernes 27 · 16:30",
-              "Sábado 28 · 16:30",
-              "Domingo 29 · 16:30"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:20",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 17:15",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 11:45",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 17:15",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 19:30",
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 19:10",
+              "Viernes 4 · 21:20",
+              "Viernes 4 · 16:30"
             ],
             "listing_url": null
           },
           {
-            "name": "Reston Cinema",
+            "name": "Spazio Cines",
             "showtimes": [
-              "Jueves 3 · 22:40"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 19:30",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 19:30",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 19:30"
             ],
             "listing_url": null
           },
@@ -1475,412 +2133,355 @@
           {
             "name": "Yelmo Cines Islazul",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 20:35",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:45",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 13:30",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:45",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 21:05",
-              "Domingo 29 · 22:05",
-              "Sábado 28 · 16:30",
-              "Domingo 29 · 16:15",
-              "Martes 1 · 19:40"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 20:45",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:00",
+              "Sábado 5 · 20:45",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:00",
+              "Domingo 6 · 20:45"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines La Vaguada",
             "showtimes": [
-              "Viernes 27 · 12:15",
-              "Viernes 27 · 14:45",
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:45",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 12:20",
-              "Sábado 28 · 14:45",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:45",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:45",
-              "Viernes 27 · 12:00",
-              "Sábado 28 · 12:00",
-              "Domingo 29 · 12:00",
-              "Viernes 27 · 13:40",
-              "Sábado 28 · 13:40",
-              "Domingo 29 · 13:40",
-              "Martes 1 · 19:40"
+              "Viernes 4 · 12:00",
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 16:50",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:35",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:35",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:50",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:35",
+              "Viernes 4 · 12:50",
+              "Sábado 5 · 12:55",
+              "Domingo 6 · 12:55"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Palafox",
             "showtimes": [
-              "Viernes 27 · 19:25",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 13:20",
-              "Sábado 28 · 19:25",
-              "Sábado 28 · 22:20",
-              "Domingo 29 · 12:05",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 19:25",
-              "Domingo 29 · 22:00",
-              "Viernes 27 · 16:50",
-              "Sábado 28 · 16:50",
-              "Domingo 29 · 16:50",
-              "Lunes 30 · 19:25",
-              "Lunes 30 · 22:00",
-              "Sábado 28 · 11:55",
-              "Domingo 29 · 11:55"
+              "Viernes 4 · 19:50",
+              "Sábado 5 · 12:40",
+              "Sábado 5 · 19:50",
+              "Domingo 6 · 12:40",
+              "Domingo 6 · 19:50",
+              "Viernes 4 · 16:45",
+              "Sábado 5 · 16:50",
+              "Domingo 6 · 16:50"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Planetocio",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:25",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 20:50",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:25",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 20:50",
-              "Sábado 28 · 16:15",
-              "Domingo 29 · 16:15",
-              "Martes 1 · 19:40"
+              "Viernes 4 · 16:45",
+              "Viernes 4 · 17:05",
+              "Viernes 4 · 18:05",
+              "Viernes 4 · 19:45",
+              "Viernes 4 · 20:25",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:05",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 20:25",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:05",
+              "Domingo 6 · 18:05",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 20:25",
+              "Martes 8 · 20:25"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Plaza Norte 2",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 17:10",
-              "Viernes 27 · 18:25",
-              "Viernes 27 · 18:30",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 20:50",
-              "Viernes 27 · 21:00",
-              "Viernes 27 · 22:10",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 12:15",
-              "Sábado 28 · 12:40",
-              "Sábado 28 · 14:45",
-              "Sábado 28 · 15:50",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:45",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 21:15",
-              "Sábado 28 · 22:15",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 12:40",
-              "Domingo 29 · 13:00",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 15:50",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 18:25",
-              "Domingo 29 · 19:45",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 20:50",
-              "Domingo 29 · 21:15",
-              "Sábado 28 · 13:00",
-              "Sábado 28 · 15:20",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 14:50",
-              "Sábado 28 · 12:50"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 19:30",
+              "Viernes 4 · 19:50",
+              "Viernes 4 · 20:35",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 15:30",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 20:30",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 15:30",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 19:30",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 20:30",
+              "Sábado 5 · 13:00",
+              "Domingo 6 · 13:00",
+              "Domingo 6 · 12:30",
+              "Sábado 5 · 12:30"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Plenilunio",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:25",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 20:50",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 11:55",
-              "Domingo 29 · 12:35",
-              "Domingo 29 · 14:50",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:25",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 20:50",
-              "Domingo 29 · 22:05",
-              "Sábado 28 · 16:30",
-              "Domingo 29 · 13:35",
-              "Domingo 29 · 16:30",
-              "Domingo 29 · 12:10"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 17:05",
+              "Viernes 4 · 18:15",
+              "Viernes 4 · 19:55",
+              "Viernes 4 · 20:30",
+              "Sábado 5 · 15:55",
+              "Sábado 5 · 17:00",
+              "Sábado 5 · 17:05",
+              "Sábado 5 · 18:15",
+              "Sábado 5 · 19:55",
+              "Sábado 5 · 20:30",
+              "Domingo 6 · 12:20",
+              "Domingo 6 · 12:50",
+              "Domingo 6 · 15:55",
+              "Domingo 6 · 17:00",
+              "Domingo 6 · 17:05",
+              "Domingo 6 · 18:15",
+              "Domingo 6 · 19:55",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 13:20",
+              "Martes 8 · 20:30"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Rivas H2O",
             "showtimes": [
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:25",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:50",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:25",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:50",
-              "Domingo 29 · 22:05",
-              "Sábado 28 · 15:45",
-              "Domingo 29 · 15:45",
-              "Martes 1 · 19:40"
+              "Viernes 4 · 17:05",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:35",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:05",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:35",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:05",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:35",
+              "Martes 8 · 20:35"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Cines Tresaguas",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:20",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 20:40",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 15:45",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:20",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 20:40",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 12:15",
-              "Domingo 29 · 12:30",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 16:45",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:20",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 20:50",
-              "Sábado 28 · 16:00",
-              "Domingo 29 · 13:30",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 13:00"
+              "Viernes 4 · 17:00",
+              "Viernes 4 · 17:20",
+              "Viernes 4 · 18:10",
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 20:35",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 16:45",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 19:45",
+              "Sábado 5 · 20:35",
+              "Domingo 6 · 12:05",
+              "Domingo 6 · 12:30",
+              "Domingo 6 · 14:30",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 16:45",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 19:45",
+              "Domingo 6 · 20:30",
+              "Domingo 6 · 13:15"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "Yelmo Parque Corredor",
             "showtimes": [
-              "Viernes 27 · 17:15",
-              "Viernes 27 · 18:25",
-              "Viernes 27 · 19:40",
-              "Viernes 27 · 20:50",
-              "Viernes 27 · 22:05",
-              "Sábado 28 · 16:05",
-              "Sábado 28 · 17:15",
-              "Sábado 28 · 18:25",
-              "Sábado 28 · 19:40",
-              "Sábado 28 · 20:50",
-              "Sábado 28 · 22:05",
-              "Domingo 29 · 14:45",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 17:15",
-              "Domingo 29 · 18:25",
-              "Domingo 29 · 19:40",
-              "Domingo 29 · 20:50",
-              "Sábado 28 · 16:20",
-              "Domingo 29 · 16:20",
-              "Domingo 29 · 13:35"
+              "Viernes 4 · 17:15",
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:35",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 17:15",
+              "Sábado 5 · 18:10",
+              "Sábado 5 · 20:35",
+              "Domingo 6 · 13:10",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 17:15",
+              "Domingo 6 · 18:10",
+              "Domingo 6 · 20:35",
+              "Martes 8 · 20:15"
             ],
             "listing_url": "https://yelmocines.es"
           },
           {
             "name": "mk2 Palacio de Hielo",
             "showtimes": [
-              "Viernes 27 · 17:00",
-              "Viernes 27 · 19:00",
-              "Sábado 28 · 17:00",
-              "Sábado 28 · 19:00",
-              "Domingo 29 · 17:00",
-              "Domingo 29 · 19:00",
-              "Sábado 28 · 11:45",
-              "Domingo 29 · 11:45"
+              "Viernes 4 · 16:00",
+              "Viernes 4 · 18:15",
+              "Sábado 5 · 12:00",
+              "Sábado 5 · 16:00",
+              "Sábado 5 · 18:25",
+              "Domingo 6 · 12:00",
+              "Domingo 6 · 16:00",
+              "Domingo 6 · 18:25",
+              "Domingo 6 · 11:45"
             ],
             "listing_url": "https://www.mk2cines.es"
           }
-        ]
+        ],
+        "awards": null
       },
       {
-        "imdb_id": "tt36408401",
-        "title": "Las nuevas desventuras de Cliff Booth",
-        "poster": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-        "rating": 8.0,
-        "imdb_url": "https://www.imdb.com/title/tt36408401/",
-        "reason": "Está en tu lista de pendientes",
-        "score": 100,
-        "release_date": "2026-11-27",
+        "imdb_id": "tt36639956",
+        "title": "Chico de hierro",
+        "poster": "https://image.tmdb.org/t/p/w500/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+        "rating": 8.052,
+        "imdb_url": "https://www.imdb.com/title/tt36639956/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": "2026-11-20",
         "cinemas": [
           {
-            "name": "Cinesa Las Rozas - Heron City",
-            "showtimes": [
-              "Viernes 27 · 15:45",
-              "Viernes 27 · 22:15",
-              "Sábado 28 · 19:00",
-              "Sábado 28 · 22:15",
-              "Domingo 29 · 15:45",
-              "Domingo 29 · 19:00",
-              "Viernes 27 · 19:00",
-              "Sábado 28 · 15:45",
-              "Domingo 29 · 12:00",
-              "Domingo 29 · 22:15"
-            ],
-            "listing_url": "https://www.cinesa.es"
-          },
-          {
-            "name": "Kinépolis Madrid Ciudad de la Imagen",
-            "showtimes": [
-              "Viernes 27 · 17:45",
-              "Viernes 27 · 21:00",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 19:00",
-              "Domingo 29 · 16:00",
-              "Sábado 28 · 12:00",
-              "Sábado 28 · 22:00",
-              "Domingo 29 · 19:00",
-              "Domingo 29 · 22:00"
-            ],
-            "listing_url": null
+            "name": "Cines Embajadores",
+            "showtimes": [],
+            "listing_url": "https://cinesembajadores.es/madrid/cartelera-del-dia/"
           }
         ],
-        "source": "radar"
+        "awards": {
+          "summary": "European",
+          "total": 3,
+          "premios": [
+            {
+              "id": "efa",
+              "nombre": "European Film Awards",
+              "gala": "2027-01-16",
+              "n": 3
+            }
+          ]
+        }
       },
       {
-        "imdb_id": "tt16115226",
-        "title": "Un hombre en un puente",
-        "poster": "https://image.tmdb.org/t/p/w500/wkSaw5nAURqcBHmJ538BiMtpvye.jpg",
+        "imdb_id": "tt43662678",
+        "title": "El mal padre",
+        "poster": "https://image.tmdb.org/t/p/w500/g8JgLE6obZIf57O8nfBTSHHEQ27.jpg",
         "rating": 0.0,
-        "imdb_url": "https://www.imdb.com/title/tt16115226/",
-        "reason": "Sale Belén Cuesta y Ruth Díaz, de tus actores favoritos",
-        "score": 85,
-        "release_date": "2026-11-27",
+        "imdb_url": "https://www.imdb.com/title/tt43662678/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": "2026-11-20",
         "cinemas": [
           {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 20:00",
-              "Sábado 28 · 20:00",
-              "Domingo 29 · 20:00",
-              "Lunes 30 · 20:00",
-              "Martes 1 · 20:00",
-              "Miércoles 2 · 20:00",
-              "Jueves 3 · 20:00"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/un-hombre-en-un-puente/"
+            "name": "Cines Embajadores",
+            "showtimes": [],
+            "listing_url": "https://cinesembajadores.es/madrid/cartelera-del-dia/"
           },
           {
-            "name": "Cinesa Las Rozas - Heron City",
+            "name": "Cines Renoir (Plaza de España)",
             "showtimes": [
-              "Viernes 27 · 17:25",
-              "Viernes 27 · 21:15",
-              "Sábado 28 · 17:25",
-              "Sábado 28 · 21:15",
-              "Domingo 29 · 17:25",
-              "Domingo 29 · 21:15"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 18:05",
+              "Viernes 4 · 20:20",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 18:05",
+              "Sábado 5 · 20:20",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 18:05",
+              "Domingo 6 · 20:20",
+              "Domingo 6 · 22:00",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 18:05",
+              "Lunes 7 · 20:20",
+              "Lunes 7 · 22:00",
+              "Martes 8 · 15:50",
+              "Martes 8 · 18:05",
+              "Martes 8 · 20:20",
+              "Martes 8 · 22:00",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 18:05",
+              "Miércoles 9 · 20:20",
+              "Miércoles 9 · 22:00",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 18:05",
+              "Jueves 10 · 20:20",
+              "Jueves 10 · 22:00"
             ],
-            "listing_url": "https://www.cinesa.es"
+            "listing_url": "https://www.cinesrenoir.com/pelicula/el-mal-padre/"
           },
           {
-            "name": "Cinesa Manoteras",
+            "name": "Cines Renoir (Retiro)",
             "showtimes": [
-              "Viernes 27 · 17:40",
-              "Sábado 28 · 17:40",
-              "Domingo 29 · 17:40"
+              "Viernes 4 · 15:45",
+              "Viernes 4 · 18:00",
+              "Viernes 4 · 20:15",
+              "Sábado 5 · 15:45",
+              "Sábado 5 · 18:00",
+              "Sábado 5 · 20:15",
+              "Domingo 6 · 15:45",
+              "Domingo 6 · 18:00",
+              "Domingo 6 · 20:15",
+              "Lunes 7 · 15:45",
+              "Lunes 7 · 18:00",
+              "Lunes 7 · 20:15",
+              "Martes 8 · 15:45",
+              "Martes 8 · 18:00",
+              "Martes 8 · 20:15",
+              "Miércoles 9 · 15:45",
+              "Miércoles 9 · 18:00",
+              "Miércoles 9 · 20:15",
+              "Jueves 10 · 15:45",
+              "Jueves 10 · 18:00",
+              "Jueves 10 · 20:15"
             ],
-            "listing_url": "https://www.cinesa.es"
+            "listing_url": "https://www.cinesrenoir.com/pelicula/el-mal-padre/"
           },
           {
-            "name": "Zoco Majadahonda",
+            "name": "Mk2 Cine Paz",
             "showtimes": [
-              "Viernes 27 · 18:00",
-              "Sábado 28 · 18:00",
-              "Domingo 29 · 18:00"
+              "15:50",
+              "18:10"
             ],
-            "listing_url": null
+            "listing_url": "https://www.cinepazmadrid.es/es/detalles/115179_1_W_0/el-mal-padre"
           }
-        ]
+        ],
+        "awards": {
+          "summary": "Feroz · Forqué",
+          "total": 2,
+          "premios": [
+            {
+              "id": "feroz",
+              "nombre": "Premios Feroz",
+              "gala": "2027-01-23",
+              "n": 1
+            },
+            {
+              "id": "forque",
+              "nombre": "Premios Forqué",
+              "gala": "2026-12-19",
+              "n": 1
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt32558705",
@@ -1895,27 +2496,25 @@
           {
             "name": "Cines Renoir (Princesa)",
             "showtimes": [
-              "Viernes 27 · 15:50",
-              "Viernes 27 · 18:45",
-              "Viernes 27 · 21:40",
-              "Sábado 28 · 15:50",
-              "Sábado 28 · 18:45",
-              "Sábado 28 · 21:40",
-              "Domingo 29 · 15:50",
-              "Domingo 29 · 18:45",
-              "Domingo 29 · 21:40",
-              "Lunes 30 · 15:50",
-              "Lunes 30 · 18:45",
-              "Lunes 30 · 21:40",
-              "Martes 1 · 15:50",
-              "Martes 1 · 18:45",
-              "Martes 1 · 21:40",
-              "Miércoles 2 · 15:50",
-              "Miércoles 2 · 18:45",
-              "Miércoles 2 · 21:40",
-              "Jueves 3 · 15:50",
-              "Jueves 3 · 18:45",
-              "Jueves 3 · 21:40"
+              "Viernes 4 · 16:10",
+              "Viernes 4 · 20:10",
+              "Sábado 5 · 16:10",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 21:45",
+              "Domingo 6 · 16:10",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 21:45",
+              "Lunes 7 · 16:10",
+              "Lunes 7 · 20:10",
+              "Lunes 7 · 21:45",
+              "Martes 8 · 16:10",
+              "Martes 8 · 20:10",
+              "Martes 8 · 21:45",
+              "Miércoles 9 · 16:10",
+              "Miércoles 9 · 20:10",
+              "Miércoles 9 · 21:45",
+              "Jueves 10 · 16:10",
+              "Jueves 10 · 20:10"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/"
           },
@@ -1929,7 +2528,92 @@
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
           }
-        ]
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt25399154",
+        "title": "Rose",
+        "poster": "https://image.tmdb.org/t/p/w500/flnb7COkqD4dZNZiCacNkai22vz.jpg",
+        "rating": 7.629,
+        "imdb_url": "https://www.imdb.com/title/tt25399154/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": "2026-11-20",
+        "cinemas": [
+          {
+            "name": "Cines Golem",
+            "showtimes": [
+              "16:10",
+              "18:10",
+              "20:10",
+              "22:15"
+            ],
+            "listing_url": "https://www.golem.es/golem/pelicula/Rose-(V.O.S.E.)"
+          },
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Viernes 4 · 18:20",
+              "Sábado 5 · 18:20",
+              "Domingo 6 · 18:20",
+              "Lunes 7 · 18:20",
+              "Martes 8 · 18:20",
+              "Miércoles 9 · 18:20",
+              "Jueves 10 · 18:20"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/rose/"
+          }
+        ],
+        "awards": {
+          "summary": "European",
+          "total": 4,
+          "premios": [
+            {
+              "id": "efa",
+              "nombre": "European Film Awards",
+              "gala": "2027-01-16",
+              "n": 4
+            }
+          ]
+        }
+      },
+      {
+        "imdb_id": "tt30388264",
+        "title": "El violinista",
+        "poster": "https://image.tmdb.org/t/p/w500/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg",
+        "rating": 0.0,
+        "imdb_url": "https://www.imdb.com/title/tt30388264/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": "2026-11-13",
+        "cinemas": [
+          {
+            "name": "Cineteca (Matadero Madrid)",
+            "showtimes": [
+              "18:00"
+            ],
+            "listing_url": "https://www.cinetecamadrid.com/programacion/la-violinista"
+          }
+        ],
+        "awards": {
+          "summary": "Feroz · Forqué",
+          "total": 2,
+          "premios": [
+            {
+              "id": "feroz",
+              "nombre": "Premios Feroz",
+              "gala": "2027-01-23",
+              "n": 1
+            },
+            {
+              "id": "forque",
+              "nombre": "Premios Forqué",
+              "gala": "2026-12-19",
+              "n": 1
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt38773219",
@@ -1951,7 +2635,8 @@
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt37729109",
@@ -1978,65 +2663,42 @@
           {
             "name": "Cines Renoir (Plaza de España)",
             "showtimes": [
-              "Viernes 27 · 15:50",
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 22:15",
-              "Sábado 28 · 15:50",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 22:15",
-              "Domingo 29 · 15:50",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 22:15",
-              "Lunes 30 · 15:50",
-              "Lunes 30 · 18:15",
-              "Lunes 30 · 20:00",
-              "Lunes 30 · 22:15",
-              "Martes 1 · 15:50",
-              "Martes 1 · 18:15",
-              "Martes 1 · 20:00",
-              "Martes 1 · 22:15",
-              "Miércoles 2 · 15:50",
-              "Miércoles 2 · 18:15",
-              "Miércoles 2 · 20:00",
-              "Miércoles 2 · 22:15",
-              "Jueves 3 · 15:50",
-              "Jueves 3 · 18:15",
-              "Jueves 3 · 20:00",
-              "Jueves 3 · 22:15"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 17:35",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 21:50",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 17:35",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 21:50",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 17:35",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 21:50",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 17:35",
+              "Lunes 7 · 20:10",
+              "Lunes 7 · 21:50",
+              "Martes 8 · 15:50",
+              "Martes 8 · 17:35",
+              "Martes 8 · 20:10",
+              "Martes 8 · 21:50",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 17:35",
+              "Miércoles 9 · 20:10",
+              "Miércoles 9 · 21:50",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 17:35",
+              "Jueves 10 · 20:10",
+              "Jueves 10 · 21:50"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/ruega-por-nosotras/"
-          },
-          {
-            "name": "Cines Renoir (Retiro)",
-            "showtimes": [
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 22:30",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 22:30",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 22:30",
-              "Martes 1 · 18:00",
-              "Martes 1 · 22:30",
-              "Miércoles 2 · 18:00",
-              "Miércoles 2 · 22:30",
-              "Jueves 3 · 18:00",
-              "Jueves 3 · 22:30"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/ruega-por-nosotras/"
-          },
-          {
-            "name": "Cinesa Proyecciones",
-            "showtimes": [],
-            "listing_url": "https://www.cinesa.es/cines/proyecciones/"
           },
           {
             "name": "Mk2 Cine Paz",
             "showtimes": [
-              "16:00",
-              "18:45"
+              "19:45",
+              "22:20"
             ],
             "listing_url": "https://www.cinepazmadrid.es/es/detalles/113311_1_W_0/ruega-por-nosotras"
           },
@@ -2045,39 +2707,19 @@
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
           }
-        ]
-      },
-      {
-        "imdb_id": "tt33296229",
-        "title": "Sacamantecas",
-        "poster": "https://image.tmdb.org/t/p/w500/7338FnwdzX9oNpODZIJH1OliUGV.jpg",
-        "rating": 0.0,
-        "imdb_url": "https://www.imdb.com/title/tt33296229/",
-        "reason": "Sale Haizea Carneros, de tus actores favoritos",
-        "score": 85,
-        "release_date": "2026-11-06",
-        "cinemas": [
-          {
-            "name": "Cines Golem",
-            "showtimes": [
-              "22:00"
-            ],
-            "listing_url": "https://www.golem.es/golem/pelicula/Sacamantecas-(V.O.S.E.)"
-          },
-          {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 15:50",
-              "Sábado 28 · 15:50",
-              "Domingo 29 · 15:50",
-              "Lunes 30 · 15:50",
-              "Martes 1 · 15:50",
-              "Miércoles 2 · 15:50",
-              "Jueves 3 · 15:50"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/sacamantecas/"
-          }
-        ]
+        ],
+        "awards": {
+          "summary": "Feroz",
+          "total": 1,
+          "premios": [
+            {
+              "id": "feroz",
+              "nombre": "Premios Feroz",
+              "gala": "2027-01-23",
+              "n": 1
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt37799273",
@@ -2092,132 +2734,30 @@
           {
             "name": "Cines Renoir (Princesa)",
             "showtimes": [
-              "Viernes 27 · 17:55",
-              "Viernes 27 · 19:55",
-              "Viernes 27 · 22:25",
-              "Sábado 28 · 17:55",
-              "Sábado 28 · 19:55",
-              "Sábado 28 · 22:25",
-              "Domingo 29 · 17:55",
-              "Domingo 29 · 19:55",
-              "Domingo 29 · 22:25",
-              "Lunes 30 · 17:55",
-              "Lunes 30 · 19:55",
-              "Lunes 30 · 22:25",
-              "Martes 1 · 17:55",
-              "Martes 1 · 19:55",
-              "Martes 1 · 22:25",
-              "Miércoles 2 · 17:55",
-              "Miércoles 2 · 19:55",
-              "Miércoles 2 · 22:25",
-              "Jueves 3 · 17:55",
-              "Jueves 3 · 19:55",
-              "Jueves 3 · 22:25"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 22:35",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 22:35",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 22:35",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 22:35",
+              "Martes 8 · 15:50",
+              "Martes 8 · 22:35",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 22:35",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 22:35"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/sanguine/"
-          },
-          {
-            "name": "Cinesa Las Rozas - Heron City",
-            "showtimes": [
-              "Viernes 27 · 22:35",
-              "Sábado 28 · 19:55",
-              "Domingo 29 · 22:35",
-              "Viernes 27 · 19:55",
-              "Sábado 28 · 22:35",
-              "Domingo 29 · 19:55"
-            ],
-            "listing_url": "https://www.cinesa.es"
-          },
-          {
-            "name": "Cinesa Manoteras",
-            "showtimes": [
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:45"
-            ],
-            "listing_url": "https://www.cinesa.es"
-          },
-          {
-            "name": "Cinesa Méndez Álvaro",
-            "showtimes": [
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 12:30",
-              "Sábado 28 · 20:35",
-              "Domingo 29 · 22:40",
-              "Viernes 27 · 20:35",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 20:35"
-            ],
-            "listing_url": "https://www.cinesa.es"
-          },
-          {
-            "name": "Cinesa Nassica-Getafe",
-            "showtimes": [
-              "Viernes 27 · 20:00",
-              "Viernes 27 · 22:35",
-              "Sábado 28 · 20:00",
-              "Sábado 28 · 22:35",
-              "Domingo 29 · 20:00",
-              "Domingo 29 · 22:30"
-            ],
-            "listing_url": "https://www.cinesa.es"
-          },
-          {
-            "name": "Sala Equis",
-            "showtimes": [
-              "Miércoles 23 · 22:00",
-              "Viernes 25 · 22:00"
-            ],
-            "listing_url": null
           },
           {
             "name": "Yelmo Cines Ideal",
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
-          },
-          {
-            "name": "Yelmo Cines Plaza Norte 2",
-            "showtimes": [
-              "Viernes 27 · 20:35",
-              "Viernes 27 · 22:45",
-              "Sábado 28 · 20:30",
-              "Sábado 28 · 22:40",
-              "Domingo 29 · 20:30",
-              "Domingo 29 · 22:40",
-              "Martes 1 · 20:25"
-            ],
-            "listing_url": "https://yelmocines.es"
-          },
-          {
-            "name": "Yelmo Cines Plenilunio",
-            "showtimes": [
-              "Viernes 27 · 20:10",
-              "Viernes 27 · 22:20",
-              "Sábado 28 · 20:10",
-              "Sábado 28 · 22:20",
-              "Domingo 29 · 20:10",
-              "Domingo 29 · 22:20",
-              "Martes 1 · 22:20"
-            ],
-            "listing_url": "https://yelmocines.es"
-          },
-          {
-            "name": "Yelmo Cines Rivas H2O",
-            "showtimes": [
-              "Viernes 27 · 20:30",
-              "Viernes 27 · 22:40",
-              "Sábado 28 · 20:35",
-              "Sábado 28 · 22:45",
-              "Domingo 29 · 20:35",
-              "Domingo 29 · 22:45",
-              "Martes 1 · 20:30"
-            ],
-            "listing_url": "https://yelmocines.es"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt38349235",
@@ -2234,7 +2774,19 @@
             "showtimes": [],
             "listing_url": "https://salaequis.es"
           }
-        ]
+        ],
+        "awards": {
+          "summary": "Feroz",
+          "total": 1,
+          "premios": [
+            {
+              "id": "feroz",
+              "nombre": "Premios Feroz",
+              "gala": "2027-01-23",
+              "n": 1
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt39143902",
@@ -2247,48 +2799,12 @@
         "release_date": "2026-10-30",
         "cinemas": [
           {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 22:25",
-              "Sábado 28 · 22:25",
-              "Domingo 29 · 22:25",
-              "Lunes 30 · 22:25",
-              "Martes 1 · 22:25",
-              "Miércoles 2 · 22:25"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/leviticus/"
-          },
-          {
             "name": "Sala Equis",
             "showtimes": [],
             "listing_url": "https://salaequis.es"
           }
-        ]
-      },
-      {
-        "imdb_id": "tt29611136",
-        "title": "Wicker",
-        "poster": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
-        "rating": 8.0,
-        "imdb_url": "https://www.imdb.com/title/tt29611136/",
-        "reason": "Sale Elizabeth Debicki, de tus actores favoritos",
-        "score": 85,
-        "release_date": "2026-10-30",
-        "cinemas": [
-          {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 15:50",
-              "Sábado 28 · 15:50",
-              "Domingo 29 · 15:50",
-              "Lunes 30 · 15:50",
-              "Martes 1 · 15:50",
-              "Miércoles 2 · 15:50",
-              "Jueves 3 · 15:50"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/wicker/"
-          }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt13609648",
@@ -2303,17 +2819,18 @@
           {
             "name": "Cines Renoir (Princesa)",
             "showtimes": [
-              "Viernes 27 · 17:35",
-              "Sábado 28 · 17:35",
-              "Domingo 29 · 17:35",
-              "Lunes 30 · 17:35",
-              "Martes 1 · 17:35",
-              "Miércoles 2 · 17:35",
-              "Jueves 3 · 17:35"
+              "Viernes 4 · 17:45",
+              "Sábado 5 · 17:45",
+              "Domingo 6 · 17:45",
+              "Lunes 7 · 17:45",
+              "Martes 8 · 17:45",
+              "Miércoles 9 · 17:45",
+              "Jueves 10 · 17:45"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/sentido-y-sensibilidad/"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt2056785",
@@ -2326,27 +2843,34 @@
         "release_date": "2026-10-23",
         "cinemas": [
           {
+            "name": "Cines Embajadores",
+            "showtimes": [],
+            "listing_url": "https://cinesembajadores.es/madrid/cartelera-del-dia/"
+          },
+          {
             "name": "Cines Renoir (Princesa)",
             "showtimes": [
-              "Viernes 27 · 16:00",
-              "Viernes 27 · 18:00",
-              "Viernes 27 · 21:30",
-              "Sábado 28 · 16:00",
-              "Sábado 28 · 18:00",
-              "Sábado 28 · 21:30",
-              "Domingo 29 · 16:00",
-              "Domingo 29 · 18:00",
-              "Domingo 29 · 21:30",
-              "Lunes 30 · 16:00",
-              "Lunes 30 · 18:00",
-              "Lunes 30 · 21:30",
-              "Martes 1 · 18:00",
-              "Martes 1 · 21:30",
-              "Miércoles 2 · 16:00",
-              "Miércoles 2 · 18:00",
-              "Miércoles 2 · 21:30",
-              "Jueves 3 · 16:00",
-              "Jueves 3 · 18:00"
+              "Viernes 4 · 15:50",
+              "Viernes 4 · 20:10",
+              "Viernes 4 · 22:00",
+              "Sábado 5 · 15:50",
+              "Sábado 5 · 20:10",
+              "Sábado 5 · 22:00",
+              "Domingo 6 · 15:50",
+              "Domingo 6 · 20:10",
+              "Domingo 6 · 22:00",
+              "Lunes 7 · 15:50",
+              "Lunes 7 · 20:10",
+              "Lunes 7 · 22:00",
+              "Martes 8 · 15:50",
+              "Martes 8 · 20:10",
+              "Martes 8 · 22:00",
+              "Miércoles 9 · 15:50",
+              "Miércoles 9 · 20:10",
+              "Miércoles 9 · 22:00",
+              "Jueves 10 · 15:50",
+              "Jueves 10 · 20:10",
+              "Jueves 10 · 22:00"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/wildwood/"
           },
@@ -2355,7 +2879,8 @@
             "showtimes": [],
             "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
           }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt14173636",
@@ -2370,62 +2895,32 @@
           {
             "name": "Cines Renoir (Plaza de España)",
             "showtimes": [
-              "Viernes 27 · 16:05",
-              "Viernes 27 · 18:10",
-              "Viernes 27 · 20:15",
-              "Viernes 27 · 22:20",
-              "Sábado 28 · 16:05",
-              "Sábado 28 · 18:10",
-              "Sábado 28 · 20:15",
-              "Sábado 28 · 22:20",
-              "Domingo 29 · 16:05",
-              "Domingo 29 · 18:10",
-              "Domingo 29 · 20:15",
-              "Domingo 29 · 22:20",
-              "Lunes 30 · 16:05",
-              "Lunes 30 · 18:10",
-              "Lunes 30 · 20:15",
-              "Lunes 30 · 22:20",
-              "Martes 1 · 16:05",
-              "Martes 1 · 18:10",
-              "Martes 1 · 20:15",
-              "Martes 1 · 22:20",
-              "Miércoles 2 · 16:05",
-              "Miércoles 2 · 18:10",
-              "Miércoles 2 · 20:15",
-              "Miércoles 2 · 22:20",
-              "Jueves 3 · 16:05",
-              "Jueves 3 · 18:10",
-              "Jueves 3 · 22:20"
+              "Viernes 4 · 17:50",
+              "Viernes 4 · 20:00",
+              "Viernes 4 · 22:10",
+              "Sábado 5 · 17:50",
+              "Sábado 5 · 20:00",
+              "Sábado 5 · 22:10",
+              "Domingo 6 · 17:50",
+              "Domingo 6 · 20:00",
+              "Domingo 6 · 22:10",
+              "Lunes 7 · 17:50",
+              "Lunes 7 · 20:00",
+              "Lunes 7 · 22:10",
+              "Martes 8 · 17:50",
+              "Martes 8 · 20:00",
+              "Martes 8 · 22:10",
+              "Miércoles 9 · 17:50",
+              "Miércoles 9 · 20:00",
+              "Miércoles 9 · 22:10",
+              "Jueves 10 · 17:50",
+              "Jueves 10 · 20:00",
+              "Jueves 10 · 22:10"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/la-invitacion/"
           }
-        ]
-      },
-      {
-        "imdb_id": "tt37510326",
-        "title": "El Precio de la Red",
-        "poster": "https://image.tmdb.org/t/p/w500/xT7yxocpGjqzalCUTr9IFDf8Oyb.jpg",
-        "rating": 7.8,
-        "imdb_url": "https://www.imdb.com/title/tt37510326/",
-        "reason": "Sale Jeremy Allen White y Mikey Madison, de tus actores favoritos",
-        "score": 85,
-        "release_date": "2026-10-09",
-        "cinemas": [
-          {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 20:15",
-              "Sábado 28 · 20:15",
-              "Domingo 29 · 20:15",
-              "Lunes 30 · 20:15",
-              "Martes 1 · 20:15",
-              "Miércoles 2 · 20:15",
-              "Jueves 3 · 20:15"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/el-precio-de-la-red/"
-          }
-        ]
+        ],
+        "awards": null
       },
       {
         "imdb_id": "tt44766123",
@@ -2440,27 +2935,13 @@
           {
             "name": "Cines Renoir (Plaza de España)",
             "showtimes": [
-              "Viernes 27 · 18:15",
-              "Viernes 27 · 20:45",
-              "Viernes 27 · 22:20",
-              "Sábado 28 · 18:15",
-              "Sábado 28 · 20:45",
-              "Sábado 28 · 22:20",
-              "Domingo 29 · 18:15",
-              "Domingo 29 · 20:45",
-              "Domingo 29 · 22:20",
-              "Lunes 30 · 18:15",
-              "Lunes 30 · 20:45",
-              "Lunes 30 · 22:20",
-              "Martes 1 · 18:15",
-              "Martes 1 · 20:45",
-              "Martes 1 · 22:20",
-              "Miércoles 2 · 18:15",
-              "Miércoles 2 · 20:45",
-              "Miércoles 2 · 22:20",
-              "Jueves 3 · 18:15",
-              "Jueves 3 · 20:45",
-              "Jueves 3 · 22:20"
+              "Viernes 4 · 16:15",
+              "Sábado 5 · 16:15",
+              "Domingo 6 · 16:15",
+              "Lunes 7 · 16:15",
+              "Martes 8 · 16:15",
+              "Miércoles 9 · 16:15",
+              "Jueves 10 · 16:15"
             ],
             "listing_url": "https://www.cinesrenoir.com/pelicula/naza/"
           },
@@ -2469,7 +2950,19 @@
             "showtimes": [],
             "listing_url": "https://salaequis.es"
           }
-        ]
+        ],
+        "awards": {
+          "summary": "European",
+          "total": 3,
+          "premios": [
+            {
+              "id": "efa",
+              "nombre": "European Film Awards",
+              "gala": "2027-01-16",
+              "n": 3
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt29714073",
@@ -2486,83 +2979,369 @@
             "showtimes": [],
             "listing_url": "https://salaequis.es"
           }
-        ]
+        ],
+        "awards": null
       },
       {
-        "imdb_id": "tt27165187",
-        "title": "El final de Oak Street",
-        "poster": "https://image.tmdb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-        "rating": 7.0,
-        "imdb_url": "https://www.imdb.com/title/tt27165187/",
-        "reason": "Está en tu lista de pendientes",
-        "score": 100,
-        "release_date": "2026-08-14",
+        "imdb_id": "tt36955518",
+        "title": "Jim Queen",
+        "poster": "https://image.tmdb.org/t/p/w500/mpF0hbb9Z0SUuYSxLK2PUYImFjJ.jpg",
+        "rating": 7.9,
+        "imdb_url": "https://www.imdb.com/title/tt36955518/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": "2026-09-04",
         "cinemas": [
           {
-            "name": "Cineteca (Matadero Madrid)",
-            "showtimes": [
-              "17:00"
-            ],
-            "listing_url": "https://www.cinetecamadrid.com/programacion/end-it"
+            "name": "Sala Equis",
+            "showtimes": [],
+            "listing_url": "https://salaequis.es"
           }
-        ]
+        ],
+        "awards": {
+          "summary": "European",
+          "total": 2,
+          "premios": [
+            {
+              "id": "efa",
+              "nombre": "European Film Awards",
+              "gala": "2027-01-16",
+              "n": 2
+            }
+          ]
+        }
       },
       {
-        "imdb_id": "tt0425379",
-        "title": "Soy el ángel de la muerte (Pusher III)",
-        "poster": "https://image.tmdb.org/t/p/w500/pHQ1PB8jGvdolfPHcn1F0W8Vsyd.jpg",
-        "rating": 7.2,
-        "imdb_url": "https://www.imdb.com/title/tt0425379/",
-        "reason": "Está en tu lista de pendientes",
-        "score": 100,
-        "release_date": "2005-08-22",
-        "cinemas": [
-          {
-            "name": "Filmoteca - Cine Doré",
-            "showtimes": [
-              "29/11 20:30"
-            ],
-            "listing_url": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\thttps://entradasfilmoteca.sacatuentrada.es/es/entradas/pusher-iii-soy-el-angel-de-la-muerte-29-nov/2026-11-29\n\t\t\t\t\t\t\t\t\t\t\t\t\t"
-          }
-        ]
-      },
-      {
-        "imdb_id": "tt0396184",
-        "title": "Con las manos ensangrentadas (Pusher II)",
-        "poster": "https://image.tmdb.org/t/p/w500/sDThpbDZXby3SS529Sm7DoDmVdU.jpg",
-        "rating": 7.198,
-        "imdb_url": "https://www.imdb.com/title/tt0396184/",
-        "reason": "Está en tu lista de pendientes",
-        "score": 100,
-        "release_date": "2004-12-25",
+        "imdb_id": "tt0182236",
+        "title": "La hora de los valientes",
+        "poster": "https://image.tmdb.org/t/p/w500/6XVHCN1w6odKQpfo3LNwaaJUYOy.jpg",
+        "rating": 6.5,
+        "imdb_url": "https://www.imdb.com/title/tt0182236/",
+        "reason": "Sale Leonor Watling, de tus actores favoritos",
+        "score": 85,
+        "release_date": "1998-12-18",
         "cinemas": [
           {
             "name": "Filmoteca - Cine Doré",
             "showtimes": [
-              "28/11 20:30"
+              "05/12 19:00"
             ],
-            "listing_url": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\thttps://entradasfilmoteca.sacatuentrada.es/es/entradas/pusher-ii-con-las-manos-ensangrentadas-28-nov/2026-11-28\n\t\t\t\t\t\t\t\t\t\t\t\t\t"
+            "listing_url": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\thttps://entradasfilmoteca.sacatuentrada.es/es/entradas/la-hora-de-los-valientes-05-dic/2026-12-05\n\t\t\t\t\t\t\t\t\t\t\t\t\t"
           }
-        ]
+        ],
+        "awards": null
       },
       {
-        "imdb_id": "tt0117407",
-        "title": "Pusher, un paseo por el abismo",
-        "poster": "https://image.tmdb.org/t/p/w500/xVW0sVJaZ11q7re2wi1kAheBFvC.jpg",
-        "rating": 7.0,
-        "imdb_url": "https://www.imdb.com/title/tt0117407/",
+        "imdb_id": "tt0087332",
+        "title": "Los Cazafantasmas",
+        "poster": "https://image.tmdb.org/t/p/w500/7eZUL4fvjVkmNPbD8IxQT4X9emt.jpg",
+        "rating": 7.5,
+        "imdb_url": "https://www.imdb.com/title/tt0087332/",
         "reason": "Está en tu lista de pendientes",
         "score": 100,
-        "release_date": "1996-08-30",
+        "release_date": "1984-12-05",
+        "cinemas": [
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Jueves 10 · 20:00"
+            ],
+            "listing_url": "https://www.cinesrenoir.com/pelicula/los-cazafantasmas-wilder-cinema/"
+          }
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt0059578",
+        "title": "La muerte tenía un precio",
+        "poster": "https://image.tmdb.org/t/p/w500/1jYm6eU09zX3D5RlTGiCWbJzn5p.jpg",
+        "rating": 8.026,
+        "imdb_url": "https://www.imdb.com/title/tt0059578/",
+        "reason": "Está en tu lista de pendientes",
+        "score": 100,
+        "release_date": "1974-07-01",
         "cinemas": [
           {
             "name": "Filmoteca - Cine Doré",
             "showtimes": [
-              "27/11 20:30"
+              "04/12 20:30"
             ],
-            "listing_url": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\thttps://entradasfilmoteca.sacatuentrada.es/es/entradas/pusher-un-paseo-por-el-abismo-27-nov/2026-11-27\n\t\t\t\t\t\t\t\t\t\t\t\t\t"
+            "listing_url": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\thttps://entradasfilmoteca.sacatuentrada.es/es/entradas/la-muerte-tenia-un-precio-04-dic/2026-12-04\n\t\t\t\t\t\t\t\t\t\t\t\t\t"
           }
-        ]
+        ],
+        "awards": null
+      },
+      {
+        "imdb_id": "tt31378509",
+        "title": "Dune: Parte tres",
+        "poster": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+        "rating": 0.0,
+        "imdb_url": "https://www.imdb.com/title/tt31378509/",
+        "reason": "Está en tu lista de pendientes",
+        "score": 100,
+        "release_date": null,
+        "cinemas": [
+          {
+            "name": "Cines Renoir (Princesa)",
+            "showtimes": [
+              "Viernes 4 · 20:40",
+              "Domingo 6 · 20:40",
+              "Sábado 5 · 20:40"
+            ],
+            "listing_url": "https://www.cinesrenoir.com"
+          },
+          {
+            "name": "Cinesa  Xanadú",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Equinoccio",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa LUXE Oasiz",
+            "showtimes": [
+              "Viernes 4 · 21:45",
+              "Domingo 6 · 21:40"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Las Rozas - Heron City",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Loranca",
+            "showtimes": [
+              "Viernes 4 · 21:45",
+              "Domingo 6 · 21:45"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Manoteras",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Méndez Álvaro",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Nassica-Getafe",
+            "showtimes": [
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 17:30",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Cinesa Príncipe Pío",
+            "showtimes": [
+              "Viernes 4 · 19:25",
+              "Domingo 6 · 15:30"
+            ],
+            "listing_url": "https://www.cinesa.es"
+          },
+          {
+            "name": "Kinépolis Madrid Ciudad de la Imagen",
+            "showtimes": [
+              "Viernes 4 · 21:00",
+              "Sábado 5 · 17:25",
+              "Domingo 6 · 21:00",
+              "Viernes 4 · 17:30",
+              "Sábado 5 · 21:00",
+              "Domingo 6 · 17:30",
+              "Viernes 11 · 15:30",
+              "Sábado 12 · 22:00",
+              "Domingo 13 · 15:30"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Kinépolis Madrid Diversia",
+            "showtimes": [
+              "Viernes 4 · 18:00",
+              "Sábado 5 · 18:00",
+              "Domingo 6 · 17:30"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Ocine Quadernillos",
+            "showtimes": [
+              "Viernes 4 · 19:00",
+              "Domingo 6 · 17:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Ocine Urban Caleido",
+            "showtimes": [
+              "Viernes 4 · 19:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Ocine Urban X-Madrid",
+            "showtimes": [
+              "Viernes 4 · 19:00",
+              "Domingo 6 · 17:00"
+            ],
+            "listing_url": null
+          },
+          {
+            "name": "Yelmo Cines Ideal",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Islazul",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines La Vaguada",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Palafox",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Planetocio",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Plaza Norte 2",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Plenilunio",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Rivas H2O",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Cines Tresaguas",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          },
+          {
+            "name": "Yelmo Parque Corredor",
+            "showtimes": [
+              "Viernes 4 · 20:15",
+              "Domingo 6 · 20:15"
+            ],
+            "listing_url": "https://yelmocines.es"
+          }
+        ],
+        "awards": null,
+        "source": "radar"
+      },
+      {
+        "imdb_id": "tt40612267",
+        "title": "Forqué. El oficio de hacer cine",
+        "poster": null,
+        "rating": null,
+        "imdb_url": "https://www.imdb.com/title/tt40612267/",
+        "reason": "Nominada a premios — para verla esta semana",
+        "score": 70,
+        "release_date": null,
+        "cinemas": [
+          {
+            "name": "Cines Golem",
+            "showtimes": [
+              "18:10",
+              "22:15"
+            ],
+            "listing_url": "https://www.golem.es/golem/pelicula/Forqué.-El-oficio-de-hacer-cine"
+          },
+          {
+            "name": "Mk2 Cine Paz",
+            "showtimes": [
+              "12:30"
+            ],
+            "listing_url": "https://www.cinepazmadrid.es/es/detalles/115843_1_W_0/forque-el-oficio-de-hacer-cine"
+          },
+          {
+            "name": "Yelmo Cines Ideal",
+            "showtimes": [],
+            "listing_url": "https://yelmocines.es/cartelera/madrid/yelmo-cines-ideal/"
+          }
+        ],
+        "awards": {
+          "summary": "Forqué",
+          "total": 1,
+          "premios": [
+            {
+              "id": "forque",
+              "nombre": "Premios Forqué",
+              "gala": "2026-12-19",
+              "n": 1
+            }
+          ]
+        }
       },
       {
         "imdb_id": "tt43621154",
@@ -2575,24 +3354,12 @@
         "release_date": null,
         "cinemas": [
           {
-            "name": "Cines Renoir (Princesa)",
-            "showtimes": [
-              "Viernes 27 · 16:00",
-              "Sábado 28 · 16:00",
-              "Domingo 29 · 16:00",
-              "Lunes 30 · 16:00",
-              "Martes 1 · 16:00",
-              "Miércoles 2 · 16:00",
-              "Jueves 3 · 16:00"
-            ],
-            "listing_url": "https://www.cinesrenoir.com/pelicula/jaleos/"
-          },
-          {
             "name": "Sala Equis",
             "showtimes": [],
             "listing_url": "https://salaequis.es"
           }
-        ]
+        ],
+        "awards": null
       }
     ]
   },
