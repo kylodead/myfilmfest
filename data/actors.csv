@@ -10,7 +10,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 9,nm2251846,2019-07-29,2019-07-29,,"Joanna Kulig","Zimna wojna","24 de junio de 1982"
 10,nm0271763,2019-08-01,2019-08-01,,"Edwige Fenech","Hostel: Part II","24 de diciembre de 1948"
 11,nm5584702,2019-08-02,2019-08-02,,"Michalina Olszańska","Já, Olga Hepnarová","29 de junio de 1992"
-12,nm1206844,2019-08-03,2019-08-03,,"Drew Goddard","The Cabin in the Woods","26 de febrero de 1975"
+12,nm1206844,2019-08-03,2019-08-03,,"Drew Goddard","Project Hail Mary","26 de febrero de 1975"
 13,nm0435299,2019-08-04,2019-08-04,,"Meiko Kaji","Shurayuki-hime","24 de marzo de 1947"
 14,nm2292661,2019-08-08,2019-08-08,,"Zoe Colletti","Scary Stories to Tell in the Dark","27 de noviembre de 2001"
 15,nm0840754,2019-08-10,2019-08-10,,"Blanca Suárez","El bar","21 de octubre de 1988"
@@ -59,7 +59,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 58,nm1143816,2019-11-24,2019-11-24,,"Lily Rabe","Fractured","29 de junio"
 59,nm1396022,2019-11-27,2019-11-27,,"Anna Torv","Fringe","7 de junio de 1979"
 60,nm2193120,2019-11-27,2019-11-27,,"Hannah Gross","Joker",
-61,nm0144519,2019-12-09,2019-12-09,,"Cristina Castaño","Sin plomo","30 de octubre de 1978"
+61,nm0144519,2019-12-09,2019-12-09,,"Cristina Castaño","Lo dejo cuando quiera","30 de octubre de 1978"
 62,nm2009186,2019-12-09,2019-12-09,,"Miren Ibarguren","Los sin nombre","23 de mayo de 1980"
 63,nm9842457,2019-12-09,2019-12-09,,"Mero González","Lo carga el diablo",
 64,nm2017943,2019-12-10,2019-12-10,,"Hayley Atwell","Captain America: The First Avenger","5 de abril de 1982"
@@ -154,7 +154,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 153,nm0683467,2020-09-03,2020-09-03,,"Alison Pill","Scott Pilgrim vs. the World","27 de noviembre de 1985"
 154,nm8314228,2020-09-03,2020-09-03,,"Cailee Spaeny","Alien: Romulus","24 de julio de 1998"
 155,nm3270673,2020-09-06,2020-09-06,,"Rachel Jackson","Beats","23 de agosto"
-156,nm4456120,2020-09-11,2020-09-11,,"Elizabeth Debicki","The Great Gatsby","24 de agosto de 1990"
+156,nm4456120,2020-09-11,2020-09-11,,"Elizabeth Debicki","Everest","24 de agosto de 1990"
 157,nm2832695,2020-09-14,2020-09-14,,"Deborah Ann Woll","True Blood","7 de febrero de 1985"
 158,nm0304801,2020-09-14,2020-09-14,,"Romola Garai","Atonement","6 de agosto de 1982"
 159,nm2858875,2020-09-19,2020-09-19,,"Sydney Sweeney","Euphoria","12 de septiembre de 1997"
@@ -185,7 +185,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 184,nm2572554,2020-10-26,2020-10-26,,"Peyton List","Diary of a Wimpy Kid: Dog Days","6 de abril de 1998"
 185,nm0240318,2020-10-26,2020-10-26,,"Lola Dueñas","Mar adentro","6 de octubre de 1971"
 186,nm7527792,2020-10-26,2020-10-26,,"Ester Expósito","Venus","26 de enero de 2000"
-187,nm6077431,2020-11-04,2020-11-04,,"Mathilde Warnier","The Widow","2 de octubre de 1991"
+187,nm6077431,2020-11-04,2020-11-04,,"Mathilde Warnier","Anorgasmia (all the things we do to survive)","2 de octubre de 1991"
 188,nm0000383,2020-11-07,2020-11-07,,"Jennifer Ehle","Zero Dark Thirty","29 de diciembre de 1969"
 189,nm6077056,2020-11-07,2020-11-07,,"Morfydd Clark","Saint Maud","17 de marzo de 1989"
 190,nm9299588,2020-11-08,2020-11-08,,"Catalina Sopelana","Videoclub 2001",
@@ -208,7 +208,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 207,nm0622980,2021-01-24,2021-01-24,,"Nieves Navarro","La morte cammina con i tacchi alti","10 de noviembre de 1938"
 208,nm0952841,2021-01-24,2021-01-24,,"Mónica Zanchi","Incontri molto... ravvicinati del quarto tipo","1959"
 209,nm2129662,2021-01-29,2021-01-29,,"Cristin Milioti","Palm Springs","16 de agosto de 1985"
-210,nm0172769,2021-01-30,2021-01-30,,"Madeleine Collinson","Permissive","22 de julio de 1952"
+210,nm0172769,2021-01-30,2021-01-30,,"Madeleine Collinson","The Love Machine","22 de julio de 1952"
 211,nm0475752,2021-01-30,2021-01-30,,"Chiaki Kuriyama","Kill Bill: Vol. 1","10 de octubre de 1984"
 212,nm11929341,2021-02-05,2021-02-05,,"Tamara Saade","The Devil and the Bicycle",
 213,nm2665105,2021-02-07,2021-02-07,,"Grace Van Patten","Mayday","21 de noviembre de 1996"
@@ -216,7 +216,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 215,nm2247245,2021-02-28,2021-02-28,,"Haley Bennett","Swallow","7 de enero de 1988"
 216,nm0186225,2021-03-01,2021-03-01,,"Barbara Crampton","From Beyond","27 de diciembre"
 217,nm6764011,2021-03-02,2021-03-02,,"Madeline Quinn","The Scary of Sixty-First","22 de enero de 1991"
-218,nm0006702,2021-03-02,2021-03-02,,"Ana Belén","La pasión turca","27 de mayo de 1951"
+218,nm0006702,2021-03-02,2021-03-02,,"Ana Belén","Fortunata y Jacinta","27 de mayo de 1951"
 219,nm10823391,2021-03-03,2021-03-03,,"Elisheva Weil","Mishehu Yohav Mishehu","26 de abril de 1996"
 220,nm6597419,2021-03-03,2021-03-03,,"Ani Mesa-Perez","Destroy All Girls",
 221,nm6597420,2021-03-03,2021-03-03,,"Alessandra Mesa","Superior",
@@ -475,7 +475,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 474,nm7567645,2023-10-21,2023-10-21,,"Sarah Sherman","Three Busy Debras","7 de marzo de 1993"
 475,nm11109114,2023-10-21,2023-10-21,,"Chloe Troast","Please Don't Destroy: The Treasure of Foggy Mountain","14 de mayo de 1997"
 476,nm8298041,2023-10-21,2023-10-21,,"Laia Manzanares","La Tierra llamando a Ana","30 de marzo de 1994"
-477,nm5184937,2023-10-27,2023-10-27,,"Felicity Anne","Devil in Ohio",
+477,nm5184937,2023-10-27,2023-10-27,,"Felicity Anne","The Fall of the House of Usher",
 478,nm3192593,2023-10-29,2023-10-29,,"Lydia Fairén","Rey Gitano","2 de octubre de 1989"
 479,nm3957052,2023-11-08,2023-11-08,,"Jenna Kanell","Terrifier","12 de noviembre"
 480,nm2327927,2023-11-08,2023-11-08,,"Katie Maguire","Billions",
@@ -544,7 +544,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 543,nm6092492,2025-05-10,2025-05-10,,"Bailey Spry","It Follows",
 544,nm2714273,2025-05-10,2025-05-10,,"Lili Sepe","It Follows","13 de enero"
 545,nm8740834,2025-05-18,2025-05-18,,"Ryan Kiera Armstrong","The Lowdown","10 de marzo de 2010"
-546,nm2204429,2025-05-31,2025-05-31,,"Kim Matula","Tapawingo","23 de agosto de 1988"
+546,nm2204429,2025-05-31,2025-05-31,,"Kim Matula","Fighting with My Family","23 de agosto de 1988"
 547,nm5563492,2025-06-01,2025-06-01,,"Angélique Pleau","20 ans d'écart",
 548,nm11004152,2025-06-18,2025-06-18,,"Elizabeth Dulau","Wicked",
 549,nm9480386,2025-06-23,2025-06-23,,"Dora Dimic Rakar","Crno-bijeli svijet","1996"
@@ -557,7 +557,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 556,nm0646575,2025-09-06,2025-09-06,,"Melani Olivares","Aída","18 de febrero de 1973"
 557,nm9374927,2025-09-06,2025-09-06,,"Kelly Depeault","Noémie dit oui","6 de mayo de 2002"
 558,nm0080524,2025-09-06,2025-09-06,,"Mayim Bialik","Beaches","12 de diciembre de 1975"
-559,nm12526687,2025-09-06,2025-09-06,,"Lorea Intxausti Oregi","Todo lo que nunca fuimos",
+559,nm12526687,2025-09-06,2025-09-06,,"Lorea Intxausti Oregi","The Osha Rule",
 560,nm7165354,2025-09-07,2025-09-07,,"Marta Medina","Despertar",
 561,nm0324409,2025-09-13,2025-09-13,,"Bárbara Goenaga","Los cronocrímenes","20 de julio de 1983"
 562,nm0845209,2025-09-13,2025-09-13,,"Aitana Sánchez-Gijón","The Machinist","5 de noviembre de 1968"
@@ -566,7 +566,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 565,nm1631269,2025-09-30,2025-09-30,,"Chloë Grace Moretz","Kick-Ass","10 de febrero de 1997"
 566,nm8438061,2025-10-04,2025-10-04,,"Simone Bucio","La región salvaje",
 567,nm1910857,2025-10-05,2025-10-05,,"Marta Nieto","La mitad de Ana","31 de enero de 1982"
-568,nm11152317,2025-10-10,2025-10-10,,"Kôki","Tornado","5 de febrero de 2003"
+568,nm11152317,2025-10-10,2025-10-10,,"Kôki","Ushikubi Village","5 de febrero de 2003"
 569,nm9557828,2025-10-13,2025-10-13,,"Alexandra Lacaita","Scenes of a Hidden Self",
 570,nm11820179,2025-10-13,2025-10-13,,"Clara Ingold","Rich Flu",
 571,nm14091414,2025-11-02,2025-11-02,,"Aina Martínez","Com si fos ahir",
@@ -725,7 +725,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 724,nm0010736,2026-06-29,2026-06-29,,"Amy Adams","Arrival","20 de agosto de 1974"
 725,nm0000194,2026-06-30,2026-06-30,,"Julianne Moore","Far from Heaven","3 de diciembre de 1960"
 726,nm8619739,2026-07-03,2026-07-03,,"Paula Reyes","Casa de fieras",
-727,nm13707936,2026-07-03,2026-07-03,,"Victoria Oliver","Morangos com Açúcar",
+727,nm13707936,2026-07-03,2026-07-03,,"Victoria Oliver","El Latido de Abel",
 728,nm5229490,2026-07-03,2026-07-03,,"Vito Sanz","Volveréis",
 729,nm9816829,2026-07-03,2026-07-03,,"Isa Calderón","Millennial Mal",
 730,nm18661118,2026-07-03,2026-07-03,,"Paula Gala","Parecido a un asesinato",
@@ -771,7 +771,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 770,nm0959515,2026-08-08,2026-08-08,,"Marian Álvarez","Lo mejor de mí","1 de abril de 1978"
 771,nm5362727,2026-08-08,2026-08-08,,"Elena Sanz","Black Mirror",
 772,nm0508249,2026-08-17,2026-08-17,,"Loles León","Átame!","1 de agosto de 1950"
-773,nm1676221,2026-08-20,2026-08-20,,"Andy Samberg","Saturday Night Live","18 de agosto de 1978"
+773,nm1676221,2026-08-20,2026-08-20,,"Andy Samberg","Popstar: Never Stop Never Stopping","18 de agosto de 1978"
 774,nm7436993,2026-08-20,2026-08-20,,"Tramell Tillman","Mission: Impossible - The Final Reckoning","17 de junio de 1985"
 775,nm16659307,2026-08-25,2026-08-25,,"Six Sex","I'm a Star",
 776,nm7945379,2026-08-25,2026-08-25,,"Sarah Sawyer","Tokyo Vice",
@@ -809,7 +809,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 808,nm13511755,2026-09-30,2026-09-30,,"Lizzie Davidson","Death in Paradise",
 809,nm2306701,2026-10-03,2026-10-03,,"Javier Botet","It","30 de julio de 1977"
 810,nm2827488,2026-10-03,2026-10-03,,"Desirée de Fez","A Monster Calls",
-811,nm2015004,2026-10-03,2026-10-03,,"Berto Romero","El otro lado","17 de noviembre de 1974"
+811,nm2015004,2026-10-03,2026-10-03,,"Berto Romero","5 minutos más","17 de noviembre de 1974"
 812,nm2357847,2026-10-04,2026-10-04,,"Taylor Swift","Taylor Swift: The Eras Tour","13 de diciembre de 1989"
 813,nm2000954,2026-10-04,2026-10-04,,"Hannah Marks","Turtles All the Way Down","13 de abril"
 814,nm2969728,2026-10-05,2026-10-05,,"Susana Abaitua","Un fantasma en la batalla","5 de octubre de 1990"

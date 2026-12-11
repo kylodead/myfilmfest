@@ -1,636 +1,1030 @@
 {
- "_leeme": "Nominaciones de premios que MyFilmFest resalta. Para añadir una edición cuando se publique: rellena 'peliculas' del premio (titulo tal como se estrena en España, 'titulos_alternativos' con el título original, director si se sabe, 'categorias' con una cadena por nominación) y pon 'pendiente': false. Los premios con 'pendiente': true se ignoran. Si una película ya salió en otro premio, repítela con el MISMO título: el motor las junta.",
- "temporada": "2026-27",
- "premios": {
-  "forque": {
-   "nombre": "Premios Forqué",
-   "edicion": "32ª edición (2026)",
-   "anuncio": "2026-11-12",
-   "gala": "2026-12-19",
-   "pendiente": false,
-   "fuentes": [
-    "https://bestmovie.es/premios-forque-2026-lista-completa-de-nominados/",
-    "https://35milimetros.es/la-bola-negra-nominaciones-premios-forque-2026/"
-   ],
-   "peliculas": [
-    {
-     "titulo": "La bola negra",
-     "director": "Javier Calvo, Javier Ambrossi",
-     "categorias": [
-      "Mejor largometraje de ficción",
-      "Mejor interpretación femenina: Lola Dueñas",
-      "Mejor interpretación femenina: Penélope Cruz",
-      "Mejor interpretación masculina: Guitarricadelafuente",
-      "Premio al Cine y Educación en Valores"
-     ]
+  "_leeme": "Nominaciones de premios que MyFilmFest resalta. Para añadir una edición cuando se publique: rellena 'peliculas' del premio (titulo tal como se estrena en España, 'titulos_alternativos' con el título original, director si se sabe, 'categorias' con una cadena por nominación) y pon 'pendiente': false. Los premios con 'pendiente': true se ignoran. Si una película ya salió en otro premio, repítela con el MISMO título: el motor las junta.",
+  "temporada": "2026-27",
+  "premios": {
+    "forque": {
+      "nombre": "Premios Forqué",
+      "edicion": "32ª edición (2026)",
+      "anuncio": "2026-11-12",
+      "gala": "2026-12-19",
+      "pendiente": false,
+      "fuentes": [
+        "https://bestmovie.es/premios-forque-2026-lista-completa-de-nominados/",
+        "https://35milimetros.es/la-bola-negra-nominaciones-premios-forque-2026/"
+      ],
+      "peliculas": [
+        {
+          "titulo": "La bola negra",
+          "director": "Javier Calvo, Javier Ambrossi",
+          "categorias": [
+            "Mejor largometraje de ficción",
+            "Mejor interpretación femenina: Lola Dueñas",
+            "Mejor interpretación femenina: Penélope Cruz",
+            "Mejor interpretación masculina: Guitarricadelafuente",
+            "Premio al Cine y Educación en Valores"
+          ]
+        },
+        {
+          "titulo": "El ser querido",
+          "titulos_alternativos": [
+            "The Beloved"
+          ],
+          "director": "Rodrigo Sorogoyen",
+          "categorias": [
+            "Mejor largometraje de ficción",
+            "Mejor interpretación femenina: Victoria Luengo",
+            "Mejor interpretación masculina: Javier Bardem"
+          ]
+        },
+        {
+          "titulo": "Yo no moriré de amor",
+          "director": "Marta Matute",
+          "categorias": [
+            "Mejor largometraje de ficción",
+            "Premio al Cine y Educación en Valores"
+          ]
+        },
+        {
+          "titulo": "Tres adioses",
+          "director": "Isabel Coixet",
+          "categorias": [
+            "Mejor largometraje de ficción"
+          ]
+        },
+        {
+          "titulo": "Calle Málaga",
+          "categorias": [
+            "Mejor interpretación femenina: Carmen Maura"
+          ]
+        },
+        {
+          "titulo": "La luz",
+          "categorias": [
+            "Mejor interpretación masculina: Alberto San Juan"
+          ]
+        },
+        {
+          "titulo": "El mal padre",
+          "categorias": [
+            "Mejor interpretación masculina: Eduard Fernández"
+          ]
+        },
+        {
+          "titulo": "Iván & Hadoum",
+          "director": "Ian de la Rosa",
+          "categorias": [
+            "Premio al Cine y Educación en Valores"
+          ]
+        },
+        {
+          "titulo": "Pioneras. Solo querían jugar",
+          "titulos_alternativos": [
+            "Pioneras: solo querían jugar"
+          ],
+          "director": "Marta Díaz de Lope Díaz",
+          "categorias": [
+            "Premio al Cine y Educación en Valores"
+          ]
+        },
+        {
+          "titulo": "Hangar Rojo",
+          "director": "Juan Pablo Sallato M.",
+          "categorias": [
+            "Mejor película latinoamericana"
+          ]
+        },
+        {
+          "titulo": "La virgen de la Tosquera",
+          "director": "Laura Casabé",
+          "categorias": [
+            "Mejor película latinoamericana"
+          ]
+        },
+        {
+          "titulo": "Moscas",
+          "titulos_alternativos": [
+            "Flies"
+          ],
+          "director": "Fernando Eimbcke",
+          "categorias": [
+            "Mejor película latinoamericana"
+          ]
+        },
+        {
+          "titulo": "Narciso",
+          "director": "Marcelo Martinessi",
+          "categorias": [
+            "Mejor película latinoamericana"
+          ]
+        },
+        {
+          "titulo": "200 vidas, Paco Rabal",
+          "director": "Vanesa Benítez",
+          "categorias": [
+            "Mejor largometraje documental"
+          ]
+        },
+        {
+          "titulo": "Carlos Saura. Ese niño de la fotografía",
+          "director": "Anna Saura",
+          "categorias": [
+            "Mejor largometraje documental"
+          ]
+        },
+        {
+          "titulo": "Forqué, el oficio de hacer cine",
+          "director": "Gaizka Urresti, Rafael Maluenda",
+          "categorias": [
+            "Mejor largometraje documental"
+          ]
+        },
+        {
+          "titulo": "Historias del buen valle",
+          "director": "José Luis Guerín",
+          "categorias": [
+            "Mejor largometraje documental"
+          ]
+        },
+        {
+          "titulo": "Evolution",
+          "director": "Julio Soto Gúrpide, Zayra Muñoz Domínguez",
+          "categorias": [
+            "Mejor largometraje de animación"
+          ]
+        },
+        {
+          "titulo": "La violinista",
+          "director": "Ervin Han, Raúl García",
+          "categorias": [
+            "Mejor largometraje de animación"
+          ]
+        },
+        {
+          "titulo": "Tadeo Jones y la lámpara maravillosa",
+          "director": "Enrique Gato",
+          "categorias": [
+            "Mejor largometraje de animación"
+          ]
+        },
+        {
+          "titulo": "Winnipeg, el barco de la esperanza",
+          "director": "Beñat Beitia, Elio Quiroga",
+          "categorias": [
+            "Mejor largometraje de animación"
+          ]
+        }
+      ]
     },
-    {
-     "titulo": "El ser querido",
-     "titulos_alternativos": [
-      "The Beloved"
-     ],
-     "director": "Rodrigo Sorogoyen",
-     "categorias": [
-      "Mejor largometraje de ficción",
-      "Mejor interpretación femenina: Victoria Luengo",
-      "Mejor interpretación masculina: Javier Bardem"
-     ]
+    "feroz": {
+      "nombre": "Premios Feroz",
+      "edicion": "2027",
+      "anuncio": "2026-11-27",
+      "gala": "2027-01-23",
+      "pendiente": false,
+      "fuentes": [
+        "https://35milimetros.es/premios-feroz-2027-nominaciones/",
+        "https://www.elindependiente.com/tendencias/2026/11/27/premios-feroz-2027-lista-nominados/"
+      ],
+      "peliculas": [
+        {
+          "titulo": "La bola negra",
+          "director": "Javier Calvo, Javier Ambrossi",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor dirección",
+            "Mejor actor protagonista: Carlos González",
+            "Mejor actor protagonista: Guitarricadelafuente",
+            "Mejor actriz de reparto: Penélope Cruz",
+            "Mejor actriz de reparto: Lola Dueñas",
+            "Mejor actor de reparto: Miguel Bernardeau",
+            "Mejor actor de reparto: Milo Quifes",
+            "Mejor guion",
+            "Mejor música original"
+          ]
+        },
+        {
+          "titulo": "El ser querido",
+          "titulos_alternativos": [
+            "The Beloved"
+          ],
+          "director": "Rodrigo Sorogoyen",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor dirección",
+            "Mejor actriz protagonista: Victoria Luengo",
+            "Mejor actor protagonista: Javier Bardem",
+            "Mejor actor de reparto: Raúl Arévalo",
+            "Mejor guion",
+            "Mejor música original"
+          ]
+        },
+        {
+          "titulo": "Amarga Navidad",
+          "titulos_alternativos": [
+            "Bitter Christmas"
+          ],
+          "director": "Pedro Almodóvar",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor dirección",
+            "Mejor actriz de reparto: Aitana Sánchez-Gijón",
+            "Mejor guion",
+            "Mejor música original"
+          ]
+        },
+        {
+          "titulo": "Yo no moriré de amor",
+          "director": "Marta Matute",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor dirección",
+            "Mejor actriz protagonista: Júlia Mascort",
+            "Mejor actriz de reparto: Sonia Almarcha",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "5 minutos más",
+          "director": "Javier Ruiz Caldera",
+          "categorias": [
+            "Mejor película de comedia",
+            "Mejor dirección",
+            "Mejor actor de reparto: Javier Cámara",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "Altas capacidades",
+          "categorias": [
+            "Mejor película de comedia",
+            "Mejor actor de reparto: Juan Diego Botto",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "Tres adioses",
+          "director": "Isabel Coixet",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actriz protagonista: Alba Rohrwacher"
+          ]
+        },
+        {
+          "titulo": "Karateka",
+          "categorias": [
+            "Mejor actriz protagonista: Andrea Ros"
+          ]
+        },
+        {
+          "titulo": "Esta soledad",
+          "categorias": [
+            "Mejor actriz protagonista: Marina Salas"
+          ]
+        },
+        {
+          "titulo": "El mal padre",
+          "categorias": [
+            "Mejor actor protagonista: Eduard Fernández"
+          ]
+        },
+        {
+          "titulo": "La luz",
+          "categorias": [
+            "Mejor actor protagonista: Alberto San Juan"
+          ]
+        },
+        {
+          "titulo": "Aída y vuelta",
+          "categorias": [
+            "Mejor película de comedia"
+          ]
+        },
+        {
+          "titulo": "Pioneras. Solo querían jugar",
+          "titulos_alternativos": [
+            "Pioneras: solo querían jugar"
+          ],
+          "categorias": [
+            "Mejor película de comedia"
+          ]
+        },
+        {
+          "titulo": "Pizza Movies",
+          "categorias": [
+            "Mejor película de comedia"
+          ]
+        },
+        {
+          "titulo": "Ruega por nosotras",
+          "categorias": [
+            "Mejor actriz de reparto: Adelfa Calvo"
+          ]
+        },
+        {
+          "titulo": "Balandrau, viento salvaje",
+          "categorias": [
+            "Mejor música original"
+          ]
+        },
+        {
+          "titulo": "La violinista",
+          "categorias": [
+            "Mejor música original"
+          ]
+        }
+      ]
     },
-    {
-     "titulo": "Yo no moriré de amor",
-     "director": "Marta Matute",
-     "categorias": [
-      "Mejor largometraje de ficción",
-      "Premio al Cine y Educación en Valores"
-     ]
+    "efa": {
+      "nombre": "European Film Awards",
+      "edicion": "39ª edición (2027)",
+      "anuncio": null,
+      "gala": "2027-01-16",
+      "pendiente": false,
+      "fuentes": [
+        "https://www.europeanfilmawards.eu/award-edition/awards-2027/",
+        "https://en.wikipedia.org/wiki/39th_European_Film_Awards"
+      ],
+      "peliculas": [
+        {
+          "titulo": "Fatherland",
+          "director": "Paweł Pawlikowski",
+          "categorias": [
+            "European Film",
+            "Director: Paweł Pawlikowski",
+            "Actress: Sandra Hüller",
+            "Actor: Hanns Zischler",
+            "Screenwriter",
+            "Cinematographer",
+            "Editor",
+            "Production Designer",
+            "Casting Director",
+            "Make-up & Hair",
+            "Sound"
+          ]
+        },
+        {
+          "titulo": "La bola negra",
+          "director": "Javier Calvo, Javier Ambrossi",
+          "categorias": [
+            "European Film",
+            "Director",
+            "Screenwriter",
+            "Cinematographer",
+            "Editor",
+            "Production Designer",
+            "Costume Designer",
+            "Casting Director",
+            "Make-up & Hair",
+            "Sound"
+          ]
+        },
+        {
+          "titulo": "Fjord",
+          "director": "Cristian Mungiu",
+          "categorias": [
+            "European Film",
+            "Director",
+            "Actress: Renate Reinsve",
+            "Actor: Sebastian Stan",
+            "Screenwriter"
+          ]
+        },
+        {
+          "titulo": "Woman Unknown",
+          "titulos_alternativos": [
+            "Kvinde Ukendt"
+          ],
+          "director": "May el-Toukhy",
+          "categorias": [
+            "European Film",
+            "Actress: Mathilde Arcel",
+            "Costume Designer"
+          ]
+        },
+        {
+          "titulo": "Everytime",
+          "director": "Sandra Wollner",
+          "categorias": [
+            "Director",
+            "Screenwriter"
+          ]
+        },
+        {
+          "titulo": "Minotaur",
+          "titulos_alternativos": [
+            "Minotaure"
+          ],
+          "director": "Andrey Zvyagintsev",
+          "categorias": [
+            "Director",
+            "Screenwriter"
+          ]
+        },
+        {
+          "titulo": "Bunker",
+          "categorias": [
+            "Actress: Penélope Cruz",
+            "Composer: Volker Bertelmann"
+          ]
+        },
+        {
+          "titulo": "Gentle Monster",
+          "categorias": [
+            "Actress: Léa Seydoux"
+          ]
+        },
+        {
+          "titulo": "Rose",
+          "categorias": [
+            "Actress: Sandra Hüller",
+            "Composer",
+            "Costume Designer",
+            "Production Designer"
+          ]
+        },
+        {
+          "titulo": "Elsinore",
+          "categorias": [
+            "Actor: Andrew Scott",
+            "Casting Director"
+          ]
+        },
+        {
+          "titulo": "A Man of His Time",
+          "titulos_alternativos": [
+            "Notre salut"
+          ],
+          "categorias": [
+            "Actor: Swann Arlaud"
+          ]
+        },
+        {
+          "titulo": "El ser querido",
+          "titulos_alternativos": [
+            "The Beloved"
+          ],
+          "director": "Rodrigo Sorogoyen",
+          "categorias": [
+            "Actor: Javier Bardem"
+          ]
+        },
+        {
+          "titulo": "Amarga Navidad",
+          "titulos_alternativos": [
+            "Bitter Christmas"
+          ],
+          "director": "Pedro Almodóvar",
+          "categorias": [
+            "Composer: Alberto Iglesias"
+          ]
+        },
+        {
+          "titulo": "Coward",
+          "categorias": [
+            "Cinematographer",
+            "Make-up & Hair"
+          ]
+        },
+        {
+          "titulo": "Yellow Letters",
+          "titulos_alternativos": [
+            "Gelbe Briefe"
+          ],
+          "categorias": [
+            "Editor"
+          ]
+        },
+        {
+          "titulo": "Rehearsals for a Revolution",
+          "director": "Pegah Ahangarani",
+          "categorias": [
+            "European Film",
+            "Documentary"
+          ]
+        },
+        {
+          "titulo": "Letters from the Silenced Country",
+          "titulos_alternativos": [
+            "Listy"
+          ],
+          "director": "Andrei Kutsila",
+          "categorias": [
+            "European Film",
+            "Documentary"
+          ]
+        },
+        {
+          "titulo": "Naza",
+          "director": "Yuval Abraham, Rachel Szor",
+          "categorias": [
+            "European Film",
+            "Documentary",
+            "Sound"
+          ]
+        },
+        {
+          "titulo": "To Hold a Mountain",
+          "titulos_alternativos": [
+            "Planina"
+          ],
+          "director": "Biljana Tutorov, Petar Glomazić",
+          "categorias": [
+            "European Film",
+            "Documentary"
+          ]
+        },
+        {
+          "titulo": "Whispers in the Woods",
+          "titulos_alternativos": [
+            "Le chant des forêts"
+          ],
+          "director": "Vincent Munier",
+          "categorias": [
+            "European Film",
+            "Documentary"
+          ]
+        },
+        {
+          "titulo": "In Waves",
+          "director": "Phuong Mai Nguyen",
+          "categorias": [
+            "European Film",
+            "Animation"
+          ]
+        },
+        {
+          "titulo": "Iron Boy",
+          "titulos_alternativos": [
+            "Le corset"
+          ],
+          "director": "Louis Clichy",
+          "categorias": [
+            "European Film",
+            "Animation",
+            "Young Audience Award"
+          ]
+        },
+        {
+          "titulo": "Jim Queen",
+          "director": "Marco Nguyen, Nicolas Athané",
+          "categorias": [
+            "European Film",
+            "Animation"
+          ]
+        },
+        {
+          "titulo": "Lucy Lost",
+          "director": "Olivier Clert",
+          "categorias": [
+            "European Film",
+            "Animation"
+          ]
+        },
+        {
+          "titulo": "Viva Carmen",
+          "titulos_alternativos": [
+            "Carmen, l'oiseau rebelle"
+          ],
+          "director": "Sébastien Laudenbach",
+          "categorias": [
+            "European Film",
+            "Animation"
+          ]
+        },
+        {
+          "titulo": "La Gradiva",
+          "director": "Marine Atlan",
+          "categorias": [
+            "European Film"
+          ]
+        }
+      ]
     },
-    {
-     "titulo": "Tres adioses",
-     "director": "Isabel Coixet",
-     "categorias": [
-      "Mejor largometraje de ficción"
-     ]
+    "goya": {
+      "nombre": "Premios Goya",
+      "edicion": "41ª edición (2027)",
+      "anuncio": null,
+      "gala": null,
+      "pendiente": true,
+      "peliculas": []
     },
-    {
-     "titulo": "Calle Málaga",
-     "categorias": [
-      "Mejor interpretación femenina: Carmen Maura"
-     ]
+    "gaudi": {
+      "nombre": "Premis Gaudí",
+      "edicion": "2027",
+      "anuncio": null,
+      "gala": null,
+      "pendiente": true,
+      "peliculas": []
     },
-    {
-     "titulo": "La luz",
-     "categorias": [
-      "Mejor interpretación masculina: Alberto San Juan"
-     ]
+    "globos": {
+      "nombre": "Globos de Oro",
+      "edicion": "84ª edición (2027)",
+      "anuncio": "2026-12-07",
+      "gala": "2027-01-10",
+      "pendiente": false,
+      "peliculas": [
+        {
+          "titulo": "All of a Sudden",
+          "titulos_alternativos": [
+            "Soudain"
+          ],
+          "director": "Ryusuke Hamaguchi",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actriz de drama: Virginie Efira",
+            "Mejor actriz de reparto: Tao Okamoto",
+            "Mejor película de habla no inglesa",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "Club Kid",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película dramática"
+          ]
+        },
+        {
+          "titulo": "Fjord",
+          "titulos_alternativos": [],
+          "director": "Cristian Mungiu",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actriz de drama: Renate Reinsve",
+            "Mejor actor de drama: Sebastian Stan",
+            "Mejor película de habla no inglesa"
+          ]
+        },
+        {
+          "titulo": "La bola negra",
+          "titulos_alternativos": [],
+          "director": "Javier Calvo, Javier Ambrossi",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actor de reparto: Guitarricadelafuente",
+            "Mejor película de habla no inglesa",
+            "Mejor dirección",
+            "Mejor guion",
+            "Mejor banda sonora",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "The Odyssey",
+          "titulos_alternativos": [
+            "La Odisea"
+          ],
+          "director": "Christopher Nolan",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actor de drama: Matt Damon",
+            "Mejor actriz de reparto: Anne Hathaway",
+            "Mejor actriz de reparto: Samantha Morton",
+            "Mejor actor de reparto: John Leguizamo",
+            "Logro cinematográfico y de taquilla",
+            "Mejor dirección",
+            "Mejor banda sonora",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Possible Love",
+          "titulos_alternativos": [
+            "Un amor posible"
+          ],
+          "director": "Lee Chang-dong",
+          "categorias": [
+            "Mejor película dramática",
+            "Mejor actriz de drama: Jeon Do-yeon",
+            "Mejor película de habla no inglesa",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "The Debut",
+          "titulos_alternativos": [
+            "El debut"
+          ],
+          "director": "Jesse Eisenberg",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actriz de comedia o musical: Julianne Moore",
+            "Mejor actor de reparto: Paul Giamatti",
+            "Mejor dirección",
+            "Mejor guion",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "I Play Rocky",
+          "titulos_alternativos": [
+            "Yo soy Rocky"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actor de comedia o musical: Anthony Ippolito"
+          ]
+        },
+        {
+          "titulo": "The Invite",
+          "titulos_alternativos": [
+            "La invitación"
+          ],
+          "director": "Olivia Wilde",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actriz de comedia o musical: Olivia Wilde",
+            "Mejor actor de comedia o musical: Seth Rogen",
+            "Mejor actriz de reparto: Penélope Cruz",
+            "Mejor actor de reparto: Edward Norton",
+            "Mejor dirección",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "Obsession",
+          "titulos_alternativos": [
+            "Obsesión"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actriz de comedia o musical: Inde Navarrette",
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "Project Hail Mary",
+          "titulos_alternativos": [
+            "Proyecto salvación"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actor de comedia o musical: Ryan Gosling",
+            "Mejor banda sonora"
+          ]
+        },
+        {
+          "titulo": "Wild Horse Nine",
+          "titulos_alternativos": [],
+          "director": "Martin McDonagh",
+          "categorias": [
+            "Mejor película de comedia o musical",
+            "Mejor actor de comedia o musical: John Malkovich",
+            "Mejor actor de reparto: Sam Rockwell",
+            "Mejor dirección",
+            "Mejor guion"
+          ]
+        },
+        {
+          "titulo": "Disclosure Day",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de drama: Emily Blunt"
+          ]
+        },
+        {
+          "titulo": "Rose",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de drama: Sandra Hüller"
+          ]
+        },
+        {
+          "titulo": "Gentle Monster",
+          "titulos_alternativos": [
+            "Un monstruo amable"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de drama: Léa Seydoux"
+          ]
+        },
+        {
+          "titulo": "Behemoth!",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de drama: Pedro Pascal",
+            "Mejor banda sonora",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Primetime",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de drama: Robert Pattinson"
+          ]
+        },
+        {
+          "titulo": "Elsinore",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de drama: Andrew Scott"
+          ]
+        },
+        {
+          "titulo": "The Only Living Pickpocket in New York",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de drama: John Turturro"
+          ]
+        },
+        {
+          "titulo": "Wicker",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de comedia o musical: Olivia Colman"
+          ]
+        },
+        {
+          "titulo": "Teenage Sex and Death at Camp Miasma",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de comedia o musical: Hannah Einbinder"
+          ]
+        },
+        {
+          "titulo": "The Drama",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de comedia o musical: Zendaya"
+          ]
+        },
+        {
+          "titulo": "Artificial",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de comedia o musical: Yura Borisov",
+            "Mejor actor de reparto: Andrew Garfield",
+            "Mejor banda sonora"
+          ]
+        },
+        {
+          "titulo": "Digger",
+          "titulos_alternativos": [],
+          "director": "Alejandro G. Iñárritu",
+          "categorias": [
+            "Mejor actor de comedia o musical: Tom Cruise",
+            "Mejor dirección"
+          ]
+        },
+        {
+          "titulo": "Fatherland",
+          "titulos_alternativos": [],
+          "director": "Paweł Pawlikowski",
+          "categorias": [
+            "Mejor actriz de reparto: Sandra Hüller",
+            "Mejor película de habla no inglesa"
+          ]
+        },
+        {
+          "titulo": "Tender Loving Care",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de reparto: Kate O'Flynn"
+          ]
+        },
+        {
+          "titulo": "Minotaur",
+          "titulos_alternativos": [
+            "Minotauro"
+          ],
+          "director": "Andrey Zvyagintsev",
+          "categorias": [
+            "Mejor película de habla no inglesa"
+          ]
+        },
+        {
+          "titulo": "Coyote vs. Acme",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Iron Boy",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Ray Gunn",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Tangles",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Toy Story 5",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación",
+            "Logro cinematográfico y de taquilla",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Wildwood",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Backrooms",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "Godzilla Minus Zero",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "Michael",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "You Can See Everything",
+          "titulos_alternativos": [
+            "Puedes verlo todo"
+          ],
+          "director": "",
+          "categorias": [
+            "Logro cinematográfico y de taquilla"
+          ]
+        },
+        {
+          "titulo": "Dune: Part Three",
+          "titulos_alternativos": [
+            "Dune: Parte tres"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor banda sonora"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://awardswatch.com/84th-golden-globe-awards-nominations-the-odyssey-la-bola-negra-beef-east-of-eden-lead/",
+        "https://cinerama.es/nominados-globos-de-oro-2027/"
+      ]
     },
-    {
-     "titulo": "El mal padre",
-     "categorias": [
-      "Mejor interpretación masculina: Eduard Fernández"
-     ]
-    },
-    {
-     "titulo": "Iván & Hadoum",
-     "director": "Ian de la Rosa",
-     "categorias": [
-      "Premio al Cine y Educación en Valores"
-     ]
-    },
-    {
-     "titulo": "Pioneras. Solo querían jugar",
-     "titulos_alternativos": [
-      "Pioneras: solo querían jugar"
-     ],
-     "director": "Marta Díaz de Lope Díaz",
-     "categorias": [
-      "Premio al Cine y Educación en Valores"
-     ]
-    },
-    {
-     "titulo": "Hangar Rojo",
-     "director": "Juan Pablo Sallato M.",
-     "categorias": [
-      "Mejor película latinoamericana"
-     ]
-    },
-    {
-     "titulo": "La virgen de la Tosquera",
-     "director": "Laura Casabé",
-     "categorias": [
-      "Mejor película latinoamericana"
-     ]
-    },
-    {
-     "titulo": "Moscas",
-     "titulos_alternativos": [
-      "Flies"
-     ],
-     "director": "Fernando Eimbcke",
-     "categorias": [
-      "Mejor película latinoamericana"
-     ]
-    },
-    {
-     "titulo": "Narciso",
-     "director": "Marcelo Martinessi",
-     "categorias": [
-      "Mejor película latinoamericana"
-     ]
-    },
-    {
-     "titulo": "200 vidas, Paco Rabal",
-     "director": "Vanesa Benítez",
-     "categorias": [
-      "Mejor largometraje documental"
-     ]
-    },
-    {
-     "titulo": "Carlos Saura. Ese niño de la fotografía",
-     "director": "Anna Saura",
-     "categorias": [
-      "Mejor largometraje documental"
-     ]
-    },
-    {
-     "titulo": "Forqué, el oficio de hacer cine",
-     "director": "Gaizka Urresti, Rafael Maluenda",
-     "categorias": [
-      "Mejor largometraje documental"
-     ]
-    },
-    {
-     "titulo": "Historias del buen valle",
-     "director": "José Luis Guerín",
-     "categorias": [
-      "Mejor largometraje documental"
-     ]
-    },
-    {
-     "titulo": "Evolution",
-     "director": "Julio Soto Gúrpide, Zayra Muñoz Domínguez",
-     "categorias": [
-      "Mejor largometraje de animación"
-     ]
-    },
-    {
-     "titulo": "La violinista",
-     "director": "Ervin Han, Raúl García",
-     "categorias": [
-      "Mejor largometraje de animación"
-     ]
-    },
-    {
-     "titulo": "Tadeo Jones y la lámpara maravillosa",
-     "director": "Enrique Gato",
-     "categorias": [
-      "Mejor largometraje de animación"
-     ]
-    },
-    {
-     "titulo": "Winnipeg, el barco de la esperanza",
-     "director": "Beñat Beitia, Elio Quiroga",
-     "categorias": [
-      "Mejor largometraje de animación"
-     ]
+    "oscars": {
+      "nombre": "Oscars",
+      "edicion": "99ª edición (2027)",
+      "anuncio": "2027-01-21",
+      "gala": "2027-03-14",
+      "pendiente": true,
+      "peliculas": []
     }
-   ]
-  },
-  "feroz": {
-   "nombre": "Premios Feroz",
-   "edicion": "2027",
-   "anuncio": "2026-11-27",
-   "gala": "2027-01-23",
-   "pendiente": false,
-   "fuentes": [
-    "https://35milimetros.es/premios-feroz-2027-nominaciones/",
-    "https://www.elindependiente.com/tendencias/2026/11/27/premios-feroz-2027-lista-nominados/"
-   ],
-   "peliculas": [
-    {
-     "titulo": "La bola negra",
-     "director": "Javier Calvo, Javier Ambrossi",
-     "categorias": [
-      "Mejor película dramática",
-      "Mejor dirección",
-      "Mejor actor protagonista: Carlos González",
-      "Mejor actor protagonista: Guitarricadelafuente",
-      "Mejor actriz de reparto: Penélope Cruz",
-      "Mejor actriz de reparto: Lola Dueñas",
-      "Mejor actor de reparto: Miguel Bernardeau",
-      "Mejor actor de reparto: Milo Quifes",
-      "Mejor guion",
-      "Mejor música original"
-     ]
-    },
-    {
-     "titulo": "El ser querido",
-     "titulos_alternativos": [
-      "The Beloved"
-     ],
-     "director": "Rodrigo Sorogoyen",
-     "categorias": [
-      "Mejor película dramática",
-      "Mejor dirección",
-      "Mejor actriz protagonista: Victoria Luengo",
-      "Mejor actor protagonista: Javier Bardem",
-      "Mejor actor de reparto: Raúl Arévalo",
-      "Mejor guion",
-      "Mejor música original"
-     ]
-    },
-    {
-     "titulo": "Amarga Navidad",
-     "titulos_alternativos": [
-      "Bitter Christmas"
-     ],
-     "director": "Pedro Almodóvar",
-     "categorias": [
-      "Mejor película dramática",
-      "Mejor dirección",
-      "Mejor actriz de reparto: Aitana Sánchez-Gijón",
-      "Mejor guion",
-      "Mejor música original"
-     ]
-    },
-    {
-     "titulo": "Yo no moriré de amor",
-     "director": "Marta Matute",
-     "categorias": [
-      "Mejor película dramática",
-      "Mejor dirección",
-      "Mejor actriz protagonista: Júlia Mascort",
-      "Mejor actriz de reparto: Sonia Almarcha",
-      "Mejor guion"
-     ]
-    },
-    {
-     "titulo": "5 minutos más",
-     "director": "Javier Ruiz Caldera",
-     "categorias": [
-      "Mejor película de comedia",
-      "Mejor dirección",
-      "Mejor actor de reparto: Javier Cámara",
-      "Mejor guion"
-     ]
-    },
-    {
-     "titulo": "Altas capacidades",
-     "categorias": [
-      "Mejor película de comedia",
-      "Mejor actor de reparto: Juan Diego Botto",
-      "Mejor guion"
-     ]
-    },
-    {
-     "titulo": "Tres adioses",
-     "director": "Isabel Coixet",
-     "categorias": [
-      "Mejor película dramática",
-      "Mejor actriz protagonista: Alba Rohrwacher"
-     ]
-    },
-    {
-     "titulo": "Karateka",
-     "categorias": [
-      "Mejor actriz protagonista: Andrea Ros"
-     ]
-    },
-    {
-     "titulo": "Esta soledad",
-     "categorias": [
-      "Mejor actriz protagonista: Marina Salas"
-     ]
-    },
-    {
-     "titulo": "El mal padre",
-     "categorias": [
-      "Mejor actor protagonista: Eduard Fernández"
-     ]
-    },
-    {
-     "titulo": "La luz",
-     "categorias": [
-      "Mejor actor protagonista: Alberto San Juan"
-     ]
-    },
-    {
-     "titulo": "Aída y vuelta",
-     "categorias": [
-      "Mejor película de comedia"
-     ]
-    },
-    {
-     "titulo": "Pioneras. Solo querían jugar",
-     "titulos_alternativos": [
-      "Pioneras: solo querían jugar"
-     ],
-     "categorias": [
-      "Mejor película de comedia"
-     ]
-    },
-    {
-     "titulo": "Pizza Movies",
-     "categorias": [
-      "Mejor película de comedia"
-     ]
-    },
-    {
-     "titulo": "Ruega por nosotras",
-     "categorias": [
-      "Mejor actriz de reparto: Adelfa Calvo"
-     ]
-    },
-    {
-     "titulo": "Balandrau, viento salvaje",
-     "categorias": [
-      "Mejor música original"
-     ]
-    },
-    {
-     "titulo": "La violinista",
-     "categorias": [
-      "Mejor música original"
-     ]
-    }
-   ]
-  },
-  "efa": {
-   "nombre": "European Film Awards",
-   "edicion": "39ª edición (2027)",
-   "anuncio": null,
-   "gala": "2027-01-16",
-   "pendiente": false,
-   "fuentes": [
-    "https://www.europeanfilmawards.eu/award-edition/awards-2027/",
-    "https://en.wikipedia.org/wiki/39th_European_Film_Awards"
-   ],
-   "peliculas": [
-    {
-     "titulo": "Fatherland",
-     "director": "Paweł Pawlikowski",
-     "categorias": [
-      "European Film",
-      "Director: Paweł Pawlikowski",
-      "Actress: Sandra Hüller",
-      "Actor: Hanns Zischler",
-      "Screenwriter",
-      "Cinematographer",
-      "Editor",
-      "Production Designer",
-      "Casting Director",
-      "Make-up & Hair",
-      "Sound"
-     ]
-    },
-    {
-     "titulo": "La bola negra",
-     "director": "Javier Calvo, Javier Ambrossi",
-     "categorias": [
-      "European Film",
-      "Director",
-      "Screenwriter",
-      "Cinematographer",
-      "Editor",
-      "Production Designer",
-      "Costume Designer",
-      "Casting Director",
-      "Make-up & Hair",
-      "Sound"
-     ]
-    },
-    {
-     "titulo": "Fjord",
-     "director": "Cristian Mungiu",
-     "categorias": [
-      "European Film",
-      "Director",
-      "Actress: Renate Reinsve",
-      "Actor: Sebastian Stan",
-      "Screenwriter"
-     ]
-    },
-    {
-     "titulo": "Woman Unknown",
-     "titulos_alternativos": [
-      "Kvinde Ukendt"
-     ],
-     "director": "May el-Toukhy",
-     "categorias": [
-      "European Film",
-      "Actress: Mathilde Arcel",
-      "Costume Designer"
-     ]
-    },
-    {
-     "titulo": "Everytime",
-     "director": "Sandra Wollner",
-     "categorias": [
-      "Director",
-      "Screenwriter"
-     ]
-    },
-    {
-     "titulo": "Minotaur",
-     "titulos_alternativos": [
-      "Minotaure"
-     ],
-     "director": "Andrey Zvyagintsev",
-     "categorias": [
-      "Director",
-      "Screenwriter"
-     ]
-    },
-    {
-     "titulo": "Bunker",
-     "categorias": [
-      "Actress: Penélope Cruz",
-      "Composer: Volker Bertelmann"
-     ]
-    },
-    {
-     "titulo": "Gentle Monster",
-     "categorias": [
-      "Actress: Léa Seydoux"
-     ]
-    },
-    {
-     "titulo": "Rose",
-     "categorias": [
-      "Actress: Sandra Hüller",
-      "Composer",
-      "Costume Designer",
-      "Production Designer"
-     ]
-    },
-    {
-     "titulo": "Elsinore",
-     "categorias": [
-      "Actor: Andrew Scott",
-      "Casting Director"
-     ]
-    },
-    {
-     "titulo": "A Man of His Time",
-     "titulos_alternativos": [
-      "Notre salut"
-     ],
-     "categorias": [
-      "Actor: Swann Arlaud"
-     ]
-    },
-    {
-     "titulo": "El ser querido",
-     "titulos_alternativos": [
-      "The Beloved"
-     ],
-     "director": "Rodrigo Sorogoyen",
-     "categorias": [
-      "Actor: Javier Bardem"
-     ]
-    },
-    {
-     "titulo": "Amarga Navidad",
-     "titulos_alternativos": [
-      "Bitter Christmas"
-     ],
-     "director": "Pedro Almodóvar",
-     "categorias": [
-      "Composer: Alberto Iglesias"
-     ]
-    },
-    {
-     "titulo": "Coward",
-     "categorias": [
-      "Cinematographer",
-      "Make-up & Hair"
-     ]
-    },
-    {
-     "titulo": "Yellow Letters",
-     "titulos_alternativos": [
-      "Gelbe Briefe"
-     ],
-     "categorias": [
-      "Editor"
-     ]
-    },
-    {
-     "titulo": "Rehearsals for a Revolution",
-     "director": "Pegah Ahangarani",
-     "categorias": [
-      "European Film",
-      "Documentary"
-     ]
-    },
-    {
-     "titulo": "Letters from the Silenced Country",
-     "titulos_alternativos": [
-      "Listy"
-     ],
-     "director": "Andrei Kutsila",
-     "categorias": [
-      "European Film",
-      "Documentary"
-     ]
-    },
-    {
-     "titulo": "Naza",
-     "director": "Yuval Abraham, Rachel Szor",
-     "categorias": [
-      "European Film",
-      "Documentary",
-      "Sound"
-     ]
-    },
-    {
-     "titulo": "To Hold a Mountain",
-     "titulos_alternativos": [
-      "Planina"
-     ],
-     "director": "Biljana Tutorov, Petar Glomazić",
-     "categorias": [
-      "European Film",
-      "Documentary"
-     ]
-    },
-    {
-     "titulo": "Whispers in the Woods",
-     "titulos_alternativos": [
-      "Le chant des forêts"
-     ],
-     "director": "Vincent Munier",
-     "categorias": [
-      "European Film",
-      "Documentary"
-     ]
-    },
-    {
-     "titulo": "In Waves",
-     "director": "Phuong Mai Nguyen",
-     "categorias": [
-      "European Film",
-      "Animation"
-     ]
-    },
-    {
-     "titulo": "Iron Boy",
-     "titulos_alternativos": [
-      "Le corset"
-     ],
-     "director": "Louis Clichy",
-     "categorias": [
-      "European Film",
-      "Animation",
-      "Young Audience Award"
-     ]
-    },
-    {
-     "titulo": "Jim Queen",
-     "director": "Marco Nguyen, Nicolas Athané",
-     "categorias": [
-      "European Film",
-      "Animation"
-     ]
-    },
-    {
-     "titulo": "Lucy Lost",
-     "director": "Olivier Clert",
-     "categorias": [
-      "European Film",
-      "Animation"
-     ]
-    },
-    {
-     "titulo": "Viva Carmen",
-     "titulos_alternativos": [
-      "Carmen, l'oiseau rebelle"
-     ],
-     "director": "Sébastien Laudenbach",
-     "categorias": [
-      "European Film",
-      "Animation"
-     ]
-    },
-    {
-     "titulo": "La Gradiva",
-     "director": "Marine Atlan",
-     "categorias": [
-      "European Film"
-     ]
-    }
-   ]
-  },
-  "goya": {
-   "nombre": "Premios Goya",
-   "edicion": "41ª edición (2027)",
-   "anuncio": null,
-   "gala": null,
-   "pendiente": true,
-   "peliculas": []
-  },
-  "gaudi": {
-   "nombre": "Premis Gaudí",
-   "edicion": "2027",
-   "anuncio": null,
-   "gala": null,
-   "pendiente": true,
-   "peliculas": []
-  },
-  "globos": {
-   "nombre": "Globos de Oro",
-   "edicion": "84ª edición (2027)",
-   "anuncio": null,
-   "gala": null,
-   "pendiente": true,
-   "peliculas": []
-  },
-  "oscars": {
-   "nombre": "Oscars",
-   "edicion": "99ª edición (2027)",
-   "anuncio": "2027-01-21",
-   "gala": "2027-03-14",
-   "pendiente": true,
-   "peliculas": []
   }
- }
 }
