@@ -331,6 +331,88 @@
           "categorias": [
             "Mejor música original"
           ]
+        },
+        {
+          "titulo": "Anoche conquisté Tebas",
+          "titulos_alternativos": [],
+          "director": "Gabriel Azorín",
+          "categorias": [
+            "Arrebato de Ficción"
+          ]
+        },
+        {
+          "titulo": "Corredora",
+          "titulos_alternativos": [],
+          "director": "Laura García Alonso",
+          "categorias": [
+            "Arrebato de Ficción"
+          ]
+        },
+        {
+          "titulo": "Iván & Hadoum",
+          "titulos_alternativos": [],
+          "director": "Ian de la Rosa",
+          "categorias": [
+            "Arrebato de Ficción"
+          ]
+        },
+        {
+          "titulo": "Lejos de los árboles",
+          "titulos_alternativos": [],
+          "director": "Meritxell Colell Aparicio",
+          "categorias": [
+            "Arrebato de Ficción"
+          ]
+        },
+        {
+          "titulo": "Lionel",
+          "titulos_alternativos": [],
+          "director": "Carlos Saiz",
+          "categorias": [
+            "Arrebato de Ficción"
+          ]
+        },
+        {
+          "titulo": "Bailar la muerte",
+          "titulos_alternativos": [],
+          "director": "Luis E. Parés",
+          "categorias": [
+            "Arrebato de No Ficción"
+          ]
+        },
+        {
+          "titulo": "Historias del buen valle",
+          "titulos_alternativos": [],
+          "director": "José Luis Guerin",
+          "categorias": [
+            "Arrebato de No Ficción"
+          ]
+        },
+        {
+          "titulo": "Sucia",
+          "titulos_alternativos": [],
+          "director": "Bàrbara Mestanza, Marc Pujolar",
+          "categorias": [
+            "Arrebato de No Ficción"
+          ]
+        },
+        {
+          "titulo": "Un arbre és un arbre",
+          "titulos_alternativos": [
+            "Un árbol es un árbol"
+          ],
+          "director": "Carlos Marques-Marcet, Aleix Plademunt",
+          "categorias": [
+            "Arrebato de No Ficción"
+          ]
+        },
+        {
+          "titulo": "Una película de miedo",
+          "titulos_alternativos": [],
+          "director": "Sergio Oksman",
+          "categorias": [
+            "Arrebato de No Ficción"
+          ]
         }
       ]
     },
@@ -603,10 +685,481 @@
     "goya": {
       "nombre": "Premios Goya",
       "edicion": "41ª edición (2027)",
-      "anuncio": null,
-      "gala": null,
-      "pendiente": true,
-      "peliculas": []
+      "anuncio": "2026-12-15",
+      "gala": "2027-02-06",
+      "pendiente": false,
+      "peliculas": [
+        {
+          "titulo": "5 minutos más",
+          "titulos_alternativos": [],
+          "director": "Javier Ruiz Caldera",
+          "categorias": [
+            "Mejor película",
+            "Mejor dirección: Javier Ruiz Caldera",
+            "Mejor actor de reparto: Javier Cámara",
+            "Mejor guion original",
+            "Mejor montaje",
+            "Mejores efectos especiales",
+            "Mejor sonido"
+          ]
+        },
+        {
+          "titulo": "El director",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película",
+            "Mejor actor protagonista: David Verdaguer",
+            "Mejor guion adaptado"
+          ]
+        },
+        {
+          "titulo": "El ser querido",
+          "titulos_alternativos": [],
+          "director": "Rodrigo Sorogoyen",
+          "categorias": [
+            "Mejor película",
+            "Mejor dirección: Rodrigo Sorogoyen",
+            "Mejor actor protagonista: Javier Bardem",
+            "Mejor actriz protagonista: Victoria Luengo",
+            "Mejor actor de reparto: Raúl Arévalo",
+            "Mejor guion original",
+            "Mejor dirección de fotografía",
+            "Mejor montaje",
+            "Mejor dirección artística",
+            "Mejores efectos especiales",
+            "Mejor sonido",
+            "Mejor diseño de vestuario",
+            "Mejor maquillaje y peluquería",
+            "Mejor dirección de producción"
+          ]
+        },
+        {
+          "titulo": "La bola negra",
+          "titulos_alternativos": [],
+          "director": "Javier Calvo, Javier Ambrossi",
+          "categorias": [
+            "Mejor película",
+            "Mejor dirección: Javier Ambrossi y Javier Calvo",
+            "Mejor actor de reparto: Carlos González",
+            "Mejor actor de reparto: Miguel Bernardeau",
+            "Mejor actriz de reparto: Lola Dueñas",
+            "Mejor actriz de reparto: Penélope Cruz",
+            "Mejor actor revelación: Guitarricadelafuente",
+            "Mejor actor revelación: Milo Quifes",
+            "Mejor actriz revelación: Yenesi",
+            "Mejor guion adaptado",
+            "Mejor música original",
+            "Mejor canción original",
+            "Mejor dirección de fotografía",
+            "Mejor montaje",
+            "Mejor dirección artística",
+            "Mejores efectos especiales",
+            "Mejor sonido",
+            "Mejor diseño de vestuario",
+            "Mejor maquillaje y peluquería",
+            "Mejor dirección de producción"
+          ]
+        },
+        {
+          "titulo": "Tres adioses",
+          "titulos_alternativos": [],
+          "director": "Isabel Coixet",
+          "categorias": [
+            "Mejor película",
+            "Mejor dirección: Isabel Coixet",
+            "Mejor guion adaptado"
+          ]
+        },
+        {
+          "titulo": "Amarga Navidad",
+          "titulos_alternativos": [],
+          "director": "Pedro Almodóvar",
+          "categorias": [
+            "Mejor dirección: Pedro Almodóvar",
+            "Mejor actriz protagonista: Bárbara Lennie",
+            "Mejor actriz de reparto: Aitana Sánchez-Gijón",
+            "Mejor guion adaptado",
+            "Mejor música original",
+            "Mejor dirección de fotografía",
+            "Mejor dirección artística",
+            "Mejor sonido",
+            "Mejor dirección de producción"
+          ]
+        },
+        {
+          "titulo": "Balandrau. Viento salvaje",
+          "titulos_alternativos": [
+            "Balandrau, vent salvatge"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor actor protagonista: Álvaro Cervantes",
+            "Mejor música original",
+            "Mejores efectos especiales"
+          ]
+        },
+        {
+          "titulo": "El mal padre",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor protagonista: Eduard Fernández",
+            "Mejor actriz revelación: Meritxell Calvo"
+          ]
+        },
+        {
+          "titulo": "La luz",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor protagonista: Alberto San Juan",
+            "Mejor guion original",
+            "Mejor montaje"
+          ]
+        },
+        {
+          "titulo": "Calle Málaga",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz protagonista: Carmen Maura"
+          ]
+        },
+        {
+          "titulo": "Esta soledad",
+          "titulos_alternativos": [],
+          "director": "Javier Giner",
+          "categorias": [
+            "Mejor actriz protagonista: Marina Salas",
+            "Mejor dirección novel: Javier Giner"
+          ]
+        },
+        {
+          "titulo": "Viva",
+          "titulos_alternativos": [],
+          "director": "Aina Clotet",
+          "categorias": [
+            "Mejor actriz protagonista: Aina Clotet",
+            "Mejor dirección novel: Aina Clotet",
+            "Mejor actor revelación: Marc Soler"
+          ]
+        },
+        {
+          "titulo": "Altas capacidades",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actor de reparto: Juan Diego Botto",
+            "Mejor guion original"
+          ]
+        },
+        {
+          "titulo": "Ruega por nosotras",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor actriz de reparto: Adelfa Calvo",
+            "Mejor actriz revelación: Manuela Calle",
+            "Mejor maquillaje y peluquería"
+          ]
+        },
+        {
+          "titulo": "Yo no moriré de amor",
+          "titulos_alternativos": [],
+          "director": "Marta Matute",
+          "categorias": [
+            "Mejor actriz de reparto: Sonia Almarcha",
+            "Mejor dirección novel: Marta Matute",
+            "Mejor actor revelación: Guillermo Benet",
+            "Mejor actriz revelación: Júlia Mascort",
+            "Mejor guion original"
+          ]
+        },
+        {
+          "titulo": "Corredora",
+          "titulos_alternativos": [],
+          "director": "Laura García Alonso",
+          "categorias": [
+            "Mejor dirección novel: Laura García Alonso",
+            "Mejor actriz revelación: Alba Sáez"
+          ]
+        },
+        {
+          "titulo": "Iván & Hadoum",
+          "titulos_alternativos": [],
+          "director": "Ian de la Rosa",
+          "categorias": [
+            "Mejor dirección novel: Ian de la Rosa",
+            "Mejor actor revelación: Silver Chicón"
+          ]
+        },
+        {
+          "titulo": "Aída y vuelta",
+          "titulos_alternativos": [
+            "Aida y vuelta"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor guion adaptado",
+            "Mejor montaje"
+          ]
+        },
+        {
+          "titulo": "El pezón de Elena",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor música original",
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Tadeo Jones y la lámpara maravillosa",
+          "titulos_alternativos": [
+            "Tadeu Jones i la llàntia meravellosa"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor música original",
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Arriba Tutto",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor canción original",
+            "Mejor dirección artística",
+            "Mejor diseño de vestuario",
+            "Mejor maquillaje y peluquería"
+          ]
+        },
+        {
+          "titulo": "La vida es Verdi",
+          "titulos_alternativos": [
+            "La vida és Verdi"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Todo lo que nunca fuimos",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor canción original"
+          ]
+        },
+        {
+          "titulo": "Caminando por el diablo",
+          "titulos_alternativos": [
+            "Caminando con el diablo"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor dirección de fotografía"
+          ]
+        },
+        {
+          "titulo": "Sacamantecas",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor dirección de fotografía",
+            "Mejor dirección artística",
+            "Mejores efectos especiales",
+            "Mejor diseño de vestuario",
+            "Mejor maquillaje y peluquería",
+            "Mejor dirección de producción"
+          ]
+        },
+        {
+          "titulo": "Cada día nace un listo",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor sonido"
+          ]
+        },
+        {
+          "titulo": "Pioneras. Solo querían jugar",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor diseño de vestuario"
+          ]
+        },
+        {
+          "titulo": "Cronos",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor dirección de producción"
+          ]
+        },
+        {
+          "titulo": "Bajo el mismo sol",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película iberoamericana"
+          ]
+        },
+        {
+          "titulo": "Hangar rojo",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película iberoamericana"
+          ]
+        },
+        {
+          "titulo": "La virgen de la Tosquera",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película iberoamericana"
+          ]
+        },
+        {
+          "titulo": "Moscas",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película iberoamericana"
+          ]
+        },
+        {
+          "titulo": "Narciso",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película iberoamericana"
+          ]
+        },
+        {
+          "titulo": "Coward",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película europea"
+          ]
+        },
+        {
+          "titulo": "Fatherland",
+          "titulos_alternativos": [],
+          "director": "Paweł Pawlikowski",
+          "categorias": [
+            "Mejor película europea"
+          ]
+        },
+        {
+          "titulo": "Fjord",
+          "titulos_alternativos": [],
+          "director": "Cristian Mungiu",
+          "categorias": [
+            "Mejor película europea"
+          ]
+        },
+        {
+          "titulo": "Hamnet",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película europea"
+          ]
+        },
+        {
+          "titulo": "Rose",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película europea"
+          ]
+        },
+        {
+          "titulo": "Evolution",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Jasmine & Jambo",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "La violinista",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Winipeg, el barco de la esperanza",
+          "titulos_alternativos": [
+            "Winnipeg, el vaixell de l'esperança"
+          ],
+          "director": "",
+          "categorias": [
+            "Mejor película de animación"
+          ]
+        },
+        {
+          "titulo": "Anguita. El hombre de los tres siglos",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película documental"
+          ]
+        },
+        {
+          "titulo": "Carlos Saura. Ese niño de la fotografía",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película documental"
+          ]
+        },
+        {
+          "titulo": "Historias del buen valle",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película documental"
+          ]
+        },
+        {
+          "titulo": "Jaleos",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película documental"
+          ]
+        },
+        {
+          "titulo": "La pietà",
+          "titulos_alternativos": [],
+          "director": "",
+          "categorias": [
+            "Mejor película documental"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://www.elnacional.cat/es/cultura/nominaciones-premios-goya-2027-consulta-lista-completa-por-categoria_1740579_102.html",
+        "https://www.elespanol.com/el-cultural/cine/20261215/lista-completa-nominados-premios-goya/1003744494948_0.html"
+      ]
     },
     "gaudi": {
       "nombre": "Premis Gaudí",
