@@ -154,9 +154,9 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 153,nm0683467,2020-09-03,2020-09-03,,"Alison Pill","Scott Pilgrim vs. the World","27 de noviembre de 1985"
 154,nm8314228,2020-09-03,2020-09-03,,"Cailee Spaeny","Alien: Romulus","24 de julio de 1998"
 155,nm3270673,2020-09-06,2020-09-06,,"Rachel Jackson","Beats","23 de agosto"
-156,nm4456120,2020-09-11,2020-09-11,,"Elizabeth Debicki","The Great Gatsby","24 de agosto de 1990"
+156,nm4456120,2020-09-11,2020-09-11,,"Elizabeth Debicki","Everest","24 de agosto de 1990"
 157,nm2832695,2020-09-14,2020-09-14,,"Deborah Ann Woll","True Blood","7 de febrero de 1985"
-158,nm0304801,2020-09-14,2020-09-14,,"Romola Garai","Atonement","6 de agosto de 1982"
+158,nm0304801,2020-09-14,2020-09-14,,"Romola Garai","The Last Days on Mars","6 de agosto de 1982"
 159,nm2858875,2020-09-19,2020-09-19,,"Sydney Sweeney","Euphoria","12 de septiembre de 1997"
 160,nm9840685,2020-09-19,2020-09-19,,"Andrea Fandos","Las niñas",
 161,nm10863257,2020-09-19,2020-09-19,,"Zoé Arnao","Journey to Bethlehem",
@@ -225,7 +225,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 224,nm0370769,2021-03-18,2021-03-18,,"Linda Hayden","The Boys from Brazil","19 de enero de 1953"
 225,nm1063517,2021-03-20,2021-03-20,,"Kathryn Hahn","Afternoon Delight","23 de julio de 1973"
 226,nm3400186,2021-03-26,2021-03-26,,"Julia Garner","The Fantastic Four: First Steps","1 de febrero de 1994"
-227,nm3779551,2021-04-06,2021-04-06,,"Laura Ledesma","Dos vidas","2 de junio de 1993"
+227,nm3779551,2021-04-06,2021-04-06,,"Laura Ledesma","Diana","2 de junio de 1993"
 228,nm0790057,2021-04-24,2021-04-24,,"Alia Shawkat","Arrested Development","18 de abril de 1989"
 229,nm4699715,2021-05-02,2021-05-02,,"Madeleine Arthur","To All the Boys I've Loved Before","10 de marzo de 1997"
 230,nm2142336,2021-05-16,2021-05-16,,"Riley Keough","Mad Max: Fury Road","29 de mayo de 1989"
@@ -286,7 +286,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 285,nm0865501,2021-08-10,2021-08-10,,"Maria Teresa Toffano","La notte che Evelyn uscì dalla tomba",
 286,nm3034977,2021-08-25,2021-08-25,,"Samara Weaving","Ready or Not","23 de febrero de 1992"
 287,nm3725055,2021-09-09,2021-09-09,,"Jessica Henwick","The Royal Hotel","30 de agosto"
-288,nm0267812,2021-09-11,2021-09-11,,"Vera Farmiga","Up in the Air","6 de agosto de 1973"
+288,nm0267812,2021-09-11,2021-09-11,,"Vera Farmiga","The Departed","6 de agosto de 1973"
 289,nm2265157,2021-09-11,2021-09-11,,"Isabelle Fuhrman","Orphan","25 de febrero de 1997"
 290,nm5046593,2021-09-14,2021-09-14,,"Amy Forsyth","Hell Fest","6 de agosto de 1995"
 291,nm0169358,2021-09-16,2021-09-16,,"Emma Cohen","Novela","21 de noviembre de 1946"
@@ -324,8 +324,8 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 323,nm5157662,2021-12-22,2021-12-22,,"Lulu Wilson","The Haunting of Hill House","7 de octubre"
 324,nm5301405,2021-12-29,2021-12-29,,"Mia Goth","Pearl","25 de octubre de 1993"
 325,nm3830257,2022-01-01,2022-01-01,,"Melissa Villaseñor","Hoppers","9 de octubre de 1987"
-326,nm0150014,2022-01-12,2022-01-12,,"Pauline Challoner","One Step Beyond","1951"
-327,nm0661192,2022-01-12,2022-01-12,,"Conchita Paredes","La residencia",
+326,nm0150014,2022-01-12,2022-01-12,,"Pauline Challoner","Movie Macabre","1951"
+327,nm0661192,2022-01-12,2022-01-12,,"Conchita Paredes","Movie Macabre",
 328,nm0554718,2022-01-12,2022-01-12,,"Maribel Martín","El juglar y la reina","1 de noviembre de 1954"
 329,nm7393303,2022-01-14,2022-01-14,,"Sophie Thatcher","Companion","18 de octubre de 2000"
 330,nm1555340,2022-01-14,2022-01-14,,"Alison Brie","GLOW","29 de diciembre de 1982"
@@ -369,9 +369,9 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 368,nm10620978,2022-06-18,2022-06-18,,"Sidney Flanigan","Never Rarely Sometimes Always","19 de octubre de 1998"
 369,nm7867621,2022-06-18,2022-06-18,,"Talia Ryder","Never Rarely Sometimes Always","16 de agosto de 2002"
 370,nm0286579,2022-06-22,2022-06-22,,"Verónica Forqué","¿Qué he hecho YO para merecer esto!!","1 de diciembre de 1955"
-371,nm1105980,2022-06-29,2022-06-29,,"Kathryn Newton","Ant-Man and the Wasp: Quantumania","8 de febrero"
+371,nm1105980,2022-06-29,2022-06-29,,"Kathryn Newton","Avengers: Doomsday","8 de febrero"
 372,nm0092608,2022-07-04,2022-07-04,,"Jenovéfa Boková","Chvilky","16 de mayo de 1992"
-373,nm3987673,2022-07-05,2022-07-05,,"Ariane Labed","Attenberg","8 de mayo de 1984"
+373,nm3987673,2022-07-05,2022-07-05,,"Ariane Labed","Assassin's Creed","8 de mayo de 1984"
 374,nm3272744,2022-07-05,2022-07-05,,"Fatma Mohamed","In Fabric","4 de septiembre de 1975"
 375,nm0219827,2022-07-06,2022-07-06,,"Donna Denton","Outlaw of Gor",
 376,nm2251731,2022-07-09,2022-07-09,,"Aya Cash","The Boys","13 de julio"
@@ -471,10 +471,10 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 470,nm0444621,2023-10-13,2023-10-13,,"Monica Keena","While You Were Sleeping","28 de mayo de 1979"
 471,nm0424848,2023-10-15,2023-10-15,,"Dakota Johnson","Fifty Shades of Grey","4 de octubre de 1989"
 472,nm0803938,2023-10-16,2023-10-16,,"Brigitte Skay","Die Tote aus der Themse","18 de julio de 1940"
-473,nm7567645,2023-10-21,2023-10-21,,"Sarah Sherman","Three Busy Debras","7 de marzo de 1993"
+473,nm7567645,2023-10-21,2023-10-21,,"Sarah Sherman","Teenage Sex and Death at Camp Miasma","7 de marzo de 1993"
 474,nm11109114,2023-10-21,2023-10-21,,"Chloe Troast","Please Don't Destroy: The Treasure of Foggy Mountain","14 de mayo de 1997"
 475,nm8298041,2023-10-21,2023-10-21,,"Laia Manzanares","La Tierra llamando a Ana","30 de marzo de 1994"
-476,nm5184937,2023-10-27,2023-10-27,,"Felicity Anne","Devil in Ohio",
+476,nm5184937,2023-10-27,2023-10-27,,"Felicity Anne","The Fall of the House of Usher",
 477,nm3192593,2023-10-29,2023-10-29,,"Lydia Fairén","Rey Gitano","2 de octubre de 1989"
 478,nm3957052,2023-11-08,2023-11-08,,"Jenna Kanell","Terrifier","12 de noviembre"
 479,nm2327927,2023-11-08,2023-11-08,,"Katie Maguire","Billions",
@@ -580,7 +580,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 579,nm12196562,2025-11-24,2025-11-24,,"Sara Martínez","Todo lo otro",
 580,nm4032297,2025-11-30,2025-11-30,,"Chloe Bennet","Agents of S.H.I.E.L.D.","18 de abril de 1992"
 581,nm4874651,2025-11-30,2025-11-30,,"Dove Cameron","56 Days","15 de enero de 1996"
-582,nm1015269,2025-12-05,2025-12-05,,"Nuria Mencía","Post coitum","1972"
+582,nm1015269,2025-12-05,2025-12-05,,"Nuria Mencía","La bola negra","1972"
 583,nm6773271,2025-12-06,2025-12-06,,"Lucía Díez","El Cid","17 de junio de 1996"
 584,nm1308063,2025-12-06,2025-12-06,,"Ana Polvorosa","La fortuna","14 de diciembre de 1987"
 585,nm10628313,2025-12-12,2025-12-12,,"Mel Jarnson","Street Fighter","30 de enero de 1999"
@@ -676,7 +676,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 675,nm2216549,2026-04-25,2026-04-25,,"Úrsula Corberó","La casa de papel","11 de agosto de 1989"
 676,nm17074540,2026-04-26,2026-04-26,,"Ana Boga","Yo siempre a veces","1994"
 677,nm0763832,2026-05-02,2026-05-02,,"Eva Santolaria","Compañeros","2 de mayo de 1975"
-678,nm14184963,2026-05-02,2026-05-02,,"Andrea Reiriz","Rondallas",
+678,nm14184963,2026-05-02,2026-05-02,,"Andrea Reiriz","Dos días",
 679,nm0376716,2026-05-03,2026-05-03,,"Christina Hendricks","Ginger & Rosa","3 de mayo de 1975"
 680,nm2772584,2026-05-03,2026-05-03,,"Olivia Taylor Dudley","The Magicians","4 de noviembre de 1985"
 681,nm5262775,2026-05-07,2026-05-07,,"Aidy Bryant","Saturday Night Live","7 de mayo"
@@ -724,7 +724,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 723,nm0010736,2026-06-29,2026-06-29,,"Amy Adams","Arrival","20 de agosto de 1974"
 724,nm0000194,2026-06-30,2026-06-30,,"Julianne Moore","Far from Heaven","3 de diciembre de 1960"
 725,nm8619739,2026-07-03,2026-07-03,,"Paula Reyes","Casa de fieras",
-726,nm13707936,2026-07-03,2026-07-03,,"Victoria Oliver","Morangos com Açúcar",
+726,nm13707936,2026-07-03,2026-07-03,,"Victoria Oliver","El Latido de Abel",
 727,nm5229490,2026-07-03,2026-07-03,,"Vito Sanz","Volveréis",
 728,nm9816829,2026-07-03,2026-07-03,,"Isa Calderón","Millennial Mal",
 729,nm18661118,2026-07-03,2026-07-03,,"Paula Gala","Parecido a un asesinato",
@@ -779,7 +779,7 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 778,nm3065809,2026-08-29,2026-08-29,,"Rosabell Laurenti Sellers","Gli equilibristi","27 de marzo de 1996"
 779,nm1693112,2026-08-30,2026-08-30,,"Carlos Areces","Balada triste de trompeta","27 de marzo de 1976"
 780,nm1481149,2026-08-30,2026-08-30,,"Aitziber Garmendia","Ocho apellidos vascos","10 de diciembre de 1982"
-781,nm2255973,2026-08-31,2026-08-31,,"Donald Glover","Community","25 de septiembre de 1983"
+781,nm2255973,2026-08-31,2026-08-31,,"Donald Glover","Solo: A Star Wars Story","25 de septiembre de 1983"
 782,nm3958585,2026-09-03,2026-09-03,,"Rainey Qualley","Delilah","11 de marzo de 1990"
 783,nm3172796,2026-09-03,2026-09-03,,"Melina Matthews","The Room Next Door","21 de noviembre de 1986"
 784,nm0005403,2026-09-04,2026-09-04,,"Jason Schwartzman","Rushmore","26 de junio de 1980"
@@ -849,3 +849,8 @@ Position,Const,Created,Modified,Description,Name,Known For,Birth Date
 848,nm0261477,2026-12-14,2026-12-14,,"Mónica Estarreado","La Reina del Sur","29 de junio de 1975"
 849,nm0077597,2026-12-14,2026-12-14,,"Joséphine Berry","L'immortel","29 de enero de 1992"
 850,nm3663360,2026-12-15,2026-12-15,,"Candela Antón","Every 75 minutes",
+851,nm0000545,2026-12-20,2026-12-20,,"Helen Mirren","The Queen","26 de julio de 1945"
+852,nm12807763,2026-12-21,2026-12-21,,"Carla Domínguez","Mikaela",
+853,nm0591968,2026-12-27,2026-12-27,,"Irene Miracle","Midnight Express","24 de enero de 1954"
+854,nm0642457,2026-12-27,2026-12-27,,"Kathryn O'Reilly","Puppet Master",
+855,nm5353667,2026-12-30,2026-12-30,,"Phoebe Bridgers","Primetime","17 de agosto de 1994"
